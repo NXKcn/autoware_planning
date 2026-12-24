@@ -1,0 +1,19 @@
+{
+    "name": "freespace_planner",
+    "version": "",
+    "description": "",
+    "dependency_paths": [],
+    "dependencies": [
+        "acos_rt",
+        "orocos-kdl",
+        "transform_frame_ac",
+        "migration_utils",
+        "motion_utils",
+        "vehicle_info_util",
+        "route_handler",
+        "freespace_planning_algorithms",
+        "diagnostic_updater",
+        "obstacle_avoidance_planner",
+        "libacos_csclient"
+    ]
+}

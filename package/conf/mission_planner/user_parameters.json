@@ -1,0 +1,65 @@
+{
+  "version": "0.4.0",
+  "dataspaces": [
+    {
+      "space_name": "planning__mission_planner",
+      "data": [
+        {
+          "mode": "update",
+          "key": "mission_planner_arrival_check_distance",
+          "type": "double",
+          "access": "rw",
+          "value": 5
+        },
+        {
+          "mode": "update",
+          "key": "mission_planner_arrival_check_duration",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "mission_planner_arrival_check_angle_deg",
+          "type": "double",
+          "access": "rw",
+          "value": 45
+        },
+        {
+          "mode": "update",
+          "key": "mission_planner_map_frame",
+          "type": "string",
+          "access": "rw",
+          "value": "map"
+        },
+        {
+          "mode": "update",
+          "key": "mission_planner_default_arrival_check_lift_distance",
+          "type": "double",
+          "access": "rw",
+          "value": 2.0
+        },
+        {
+          "mode": "update",
+          "key": "forward_arrival_params",
+          "type": "array_double",
+          "access": "rw",
+          "value": [
+            1,
+            3
+          ]
+        },
+        {
+          "mode": "update",
+          "key": "backward_arrival_params",
+          "type": "array_double",
+          "access": "rw",
+          "value": [
+            2,
+            1
+          ]
+        }
+      ]
+    }
+  ]
+}

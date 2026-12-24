@@ -1,0 +1,59 @@
+{
+  "version": "0.0.1",
+  "files": {
+    "scenario_selector": [
+      "scenario_selector/user_parameters.json"
+    ],
+    "mission_planner": [
+      "mission_planner/user_parameters.json"
+    ],
+    "behavior_path_planner": [
+      "behavior_path_planner/user_parameters.json"
+    ],
+    "behavior_velocity_planner": [
+      "behavior_velocity_planner/user_parameters.json"
+    ],
+    "rtc_interface": [
+      "rtc_interface/user_parameters.json"
+    ],
+    "motion_velocity_smoother": [
+      "motion_velocity_smoother/user_parameters.json"
+    ],
+    "RTCAutoModeManagerNode": [
+      "RTCAutoModeManagerNode/user_parameters.json"
+    ],
+    "external_velocity_limit_selector": [
+      "external_velocity_limit_selector/user_parameters.json"
+    ],
+    "obstacle_stop_planner": [
+      "obstacle_stop_planner/user_parameters.json"
+    ],
+    "obstacle_avoidance_planner": [
+      "obstacle_avoidance_planner/user_parameters.json"
+    ],
+    "costmap_generator": [
+      "costmap_generator/user_parameters.json"
+    ],
+    "planning_error_monitor": [
+      "planning_error_monitor/user_parameters.json"
+    ],
+    "obstacle_velocity_limiter": [
+      "obstacle_velocity_limiter/user_parameters.json"
+    ],
+    "freespace_planner": [
+      "freespace_planner/user_parameters.json"
+    ],
+    "surround_obstacle_checker": [
+      "surround_obstacle_checker/user_parameters.json"
+    ],
+    "common": [
+      "common/user_parameters.json"
+    ],
+    "autoware_path_optimizer": [
+      "autoware_path_optimizer/user_parameters.json"
+    ],
+    "autoware_path_smoother": [
+      "autoware_path_smoother/user_parameters.json"
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "version": "0.4.0",
+  "dataspaces": [
+    {
+      "space_name": "planning__planning_error_monitor",
+      "data": [
+        {
+          "mode": "update",
+          "key": "ignore_too_close_points",
+          "type": "double",
+          "access": "rw",
+          "value": 0.01
+        },
+        {
+          "mode": "update",
+          "key": "run_mode",
+          "type": "string",
+          "access": "rw",
+          "value": "final_output"
+        },
+        {
+          "mode": "update",
+          "key": "error_curvature",
+          "type": "double",
+          "access": "rw",
+          "value": 0.2
+        },
+        {
+          "mode": "update",
+          "key": "error_interval",
+          "type": "double",
+          "access": "rw",
+          "value": 40
+        },
+        {
+          "mode": "update",
+          "key": "marker_scale",
+          "type": "double",
+          "access": "rw",
+          "value": 10
+        },
+        {
+          "mode": "update",
+          "key": "error_sharp_angle",
+          "type": "double",
+          "access": "rw",
+          "value": 0.42
+        },
+        {
+          "mode": "update",
+          "key": "error_max_acceleration",
+          "type": "double",
+          "access": "ro",
+          "value": 3
+        },
+        {
+          "mode": "update",
+          "key": "error_min_acceleration",
+          "type": "double",
+          "access": "ro",
+          "value": -5
+        },
+        {
+          "mode": "update",
+          "key": "max_cumulative_distance",
+          "type": "double",
+          "access": "ro",
+          "value": 15
+        }
+      ]
+    }
+  ]
+}

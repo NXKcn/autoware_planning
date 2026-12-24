@@ -1,0 +1,150 @@
+{
+  "version": "0.4.0",
+  "dataspaces": [
+    {
+      "space_name": "planning__costmap_generator",
+      "data": [
+        {
+          "mode": "update",
+          "key": "map_frame",
+          "type": "string",
+          "access": "rw",
+          "value": "map"
+        },
+        {
+          "mode": "update",
+          "key": "grid_length_x",
+          "type": "double",
+          "access": "rw",
+          "value": 150
+        },
+        {
+          "mode": "update",
+          "key": "grid_min_value",
+          "type": "double",
+          "access": "rw",
+          "value": 0
+        },
+        {
+          "mode": "update",
+          "key": "grid_position_x",
+          "type": "double",
+          "access": "rw",
+          "value": 0
+        },
+        {
+          "mode": "update",
+          "key": "use_wayarea",
+          "type": "bool",
+          "access": "rw",
+          "value": true
+        },
+        {
+          "mode": "update",
+          "key": "grid_resolution",
+          "type": "double",
+          "access": "rw",
+          "value": 0.2
+        },
+        {
+          "mode": "update",
+          "key": "minimum_lidar_height_thres",
+          "type": "double",
+          "access": "rw",
+          "value": -2.2
+        },
+        {
+          "mode": "update",
+          "key": "update_rate",
+          "type": "double",
+          "access": "rw",
+          "value": 10
+        },
+        {
+          "mode": "update",
+          "key": "use_points",
+          "type": "bool",
+          "access": "rw",
+          "value": false
+        },
+        {
+          "mode": "update",
+          "key": "costmap_frame",
+          "type": "string",
+          "access": "rw",
+          "value": "map"
+        },
+        {
+          "mode": "update",
+          "key": "size_of_expansion_kernel",
+          "type": "int",
+          "access": "rw",
+          "value": 9
+        },
+        {
+          "mode": "update",
+          "key": "maximum_lidar_height_thres",
+          "type": "double",
+          "access": "rw",
+          "value": 0.3
+        },
+        {
+          "mode": "update",
+          "key": "expand_polygon_size",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "vehicle_frame",
+          "type": "string",
+          "access": "rw",
+          "value": "base_link"
+        },
+        {
+          "mode": "update",
+          "key": "use_parkinglot",
+          "type": "bool",
+          "access": "rw",
+          "value": true
+        },
+        {
+          "mode": "update",
+          "key": "use_objects",
+          "type": "bool",
+          "access": "rw",
+          "value": false
+        },
+        {
+          "mode": "update",
+          "key": "grid_max_value",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "grid_length_y",
+          "type": "double",
+          "access": "rw",
+          "value": 150
+        },
+        {
+          "mode": "update",
+          "key": "grid_position_y",
+          "type": "double",
+          "access": "rw",
+          "value": 0
+        },
+        {
+          "mode": "update",
+          "key": "activate_by_scenario",
+          "type": "bool",
+          "access": "rw",
+          "value": true
+        }
+      ]
+    }
+  ]
+}

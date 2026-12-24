@@ -1,0 +1,66 @@
+{
+  "version": "0.4.0",
+  "dataspaces": [
+    {
+      "space_name": "planning__scenario_selector",
+      "data": [
+        {
+          "mode": "update",
+          "key": "update_rate",
+          "type": "double",
+          "access": "rw",
+          "value": 10.0
+        },
+        {
+          "mode": "update",
+          "key": "th_max_message_delay_sec",
+          "type": "double",
+          "access": "rw",
+          "value": 1.0
+        },
+        {
+          "mode": "update",
+          "key": "th_arrived_distance_m",
+          "type": "double",
+          "access": "rw",
+          "value": 1.0
+        },     
+        {
+          "mode": "update",
+          "key": "th_stopped_time_sec",
+          "type": "double",
+          "access": "rw",
+          "value": 1.0
+        },
+        {
+          "mode": "update",
+          "key": "th_stopped_velocity_mps",
+          "type": "double",
+          "access": "rw",
+          "value": 0.01
+        },
+        {
+          "mode": "update",
+          "key": "waypoints_velocity",
+          "type": "double",
+          "access": "rw",
+          "value": 8.0
+        },
+        {
+          "mode": "update",
+          "key": "is_parking_completed",
+          "type": "bool",
+          "access": "rw",
+          "value": false
+        },
+        {
+          "mode": "update",
+          "key": "dist_to_goal_temp",
+          "type": "double",
+          "access": "rw",
+          "value": 30.0
+        }
+      ]
+    }
+  ]
+}

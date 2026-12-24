@@ -1,0 +1,73 @@
+{
+  "version": "0.4.0",
+  "dataspaces": [
+    {
+      "space_name": "planning__external_velocity_limit_selector",
+      "data": [
+        {
+          "mode": "update",
+          "key": "limit_max_acc",
+          "type": "double",
+          "access": "rw",
+          "value": 1.0
+        },
+        {
+          "mode": "update",
+          "key": "normal_min_acc",
+          "type": "double",
+          "access": "rw",
+          "value": -0.5
+        },
+        {
+          "mode": "update",
+          "key": "normal_min_jerk",
+          "type": "double",
+          "access": "rw",
+          "value": -0.5
+        },
+        {
+          "mode": "update",
+          "key": "limit_min_jerk",
+          "type": "double",
+          "access": "rw",
+          "value": -1.5
+        },
+        {
+          "mode": "update",
+          "key": "limit_min_acc",
+          "type": "double",
+          "access": "rw",
+          "value": -2.5
+        },
+        {
+          "mode": "update",
+          "key": "normal_max_acc",
+          "type": "double",
+          "access": "rw",
+          "value": 0.5
+        },
+        {
+          "mode": "update",
+          "key": "normal_max_jerk",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "max_velocity",
+          "type": "double",
+          "access": "rw",
+          "value": 9
+        },
+        {
+          "mode": "update",
+          "key": "limit_max_jerk",
+          "type": "double",
+          "access": "rw",
+          "value": 1.5
+        }
+      ]
+    }
+  ]
+}

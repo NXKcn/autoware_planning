@@ -1,0 +1,10 @@
+{
+    "name": "external_velocity_limit_selector",
+    "version": "1.0.0",
+    "description": "",
+    "dependency_paths": [],
+    "dependencies": [
+        "libacos_csclient",
+        "migration_utils"
+    ]
+}

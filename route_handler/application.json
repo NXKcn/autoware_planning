@@ -1,0 +1,13 @@
+{
+    "name": "route_handler",
+    "version": "1.0.0",
+    "description": "",
+    "dependency_paths": [],
+    "dependencies": [
+        "lanelet2_extension",
+        "motion_utils",
+        "interpolation",
+        "migration_utils",
+        "tier4_autoware_utils"
+    ]
+}

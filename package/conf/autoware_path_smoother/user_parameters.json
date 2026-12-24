@@ -1,0 +1,185 @@
+{
+  "version": "0.4.0",
+  "dataspaces": [
+    {
+      "space_name": "planning__autoware_path_smoother",
+      "data": [
+        {
+          "mode": "update",
+          "key": "common_output_backward_traj_length",
+          "type": "double",
+          "access": "rw",
+          "value": 5
+        },
+        {
+          "mode": "update",
+          "key": "elastic_band_validation_max_error",
+          "type": "double",
+          "access": "rw",
+          "value": 3
+        },
+        {
+          "mode": "update",
+          "key": "elastic_band_qp_max_iteration",
+          "type": "int",
+          "access": "rw",
+          "value": 10000
+        },
+        {
+          "mode": "update",
+          "key": "elastic_band_weight_lat_error_weight",
+          "type": "double",
+          "access": "rw",
+          "value": 0.001
+        },
+        {
+          "mode": "update",
+          "key": "elastic_band_weight_smooth_weight",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "elastic_band_clearance_clearance_for_smooth",
+          "type": "double",
+          "access": "rw",
+          "value": 0.1
+        },
+        {
+          "mode": "update",
+          "key": "replan_max_goal_moving_dist",
+          "type": "double",
+          "access": "rw",
+          "value": 15
+        },
+        {
+          "mode": "update",
+          "key": "replan_max_path_shape_forward_lon_dist",
+          "type": "double",
+          "access": "rw",
+          "value": 100
+        },
+        {
+          "mode": "update",
+          "key": "elastic_band_qp_eps_rel",
+          "type": "double",
+          "access": "rw",
+          "value": 1E-07
+        },
+        {
+          "mode": "update",
+          "key": "elastic_band_clearance_num_joint_points",
+          "type": "int",
+          "access": "rw",
+          "value": 3
+        },
+        {
+          "mode": "update",
+          "key": "ego_nearest_yaw_threshold",
+          "type": "double",
+          "access": "rw",
+          "value": 1.046
+        },
+        {
+          "mode": "update",
+          "key": "replan_max_path_shape_forward_lat_dist",
+          "type": "double",
+          "access": "rw",
+          "value": 0.2
+        },
+        {
+          "mode": "update",
+          "key": "ego_nearest_dist_threshold",
+          "type": "double",
+          "access": "rw",
+          "value": 3
+        },
+        {
+          "mode": "update",
+          "key": "replan_max_path_shape_around_ego_lat_dist",
+          "type": "double",
+          "access": "rw",
+          "value": 2
+        },
+        {
+          "mode": "update",
+          "key": "replan_max_delta_time_sec",
+          "type": "double",
+          "access": "rw",
+          "value": 0
+        },
+        {
+          "mode": "update",
+          "key": "elastic_band_option_enable_warm_start",
+          "type": "bool",
+          "access": "rw",
+          "value": true
+        },
+        {
+          "mode": "update",
+          "key": "elastic_band_option_enable_optimization_validation",
+          "type": "bool",
+          "access": "rw",
+          "value": false
+        },
+        {
+          "mode": "update",
+          "key": "replan_enable",
+          "type": "bool",
+          "access": "rw",
+          "value": true
+        },
+        {
+          "mode": "update",
+          "key": "elastic_band_qp_eps_abs",
+          "type": "double",
+          "access": "rw",
+          "value": 1E-07
+        },
+        {
+          "mode": "update",
+          "key": "elastic_band_clearance_clearance_for_joint",
+          "type": "double",
+          "access": "rw",
+          "value": 0.1
+        },
+        {
+          "mode": "update",
+          "key": "elastic_band_clearance_clearance_for_fix",
+          "type": "double",
+          "access": "rw",
+          "value": 0
+        },
+        {
+          "mode": "update",
+          "key": "replan_max_ego_moving_dist",
+          "type": "double",
+          "access": "rw",
+          "value": 5
+        },
+        {
+          "mode": "update",
+          "key": "elastic_band_common_num_points",
+          "type": "int",
+          "access": "rw",
+          "value": 100
+        },
+        {
+          "mode": "update",
+          "key": "common_output_delta_arc_length",
+          "type": "double",
+          "access": "rw",
+          "value": 0.5
+        },
+        {
+          "mode": "update",
+          "key": "elastic_band_common_delta_arc_length",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        }
+      ]
+    }
+  ]
+}

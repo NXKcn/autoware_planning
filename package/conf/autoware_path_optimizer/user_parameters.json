@@ -1,0 +1,437 @@
+{
+  "version": "0.4.0",
+  "dataspaces": [
+    {
+      "space_name": "planning__autoware_path_optimizer",
+      "data": [
+        {
+          "mode": "update",
+          "key": "option_debug_enable_pub_extra_debug_marker",
+          "type": "bool",
+          "access": "rw",
+          "value": true
+        },
+        {
+          "mode": "update",
+          "key": "mpt_validation_max_yaw_error",
+          "type": "double",
+          "access": "rw",
+          "value": 1.046
+        },
+        {
+          "mode": "update",
+          "key": "mpt_weight_yaw_error_weight",
+          "type": "double",
+          "access": "rw",
+          "value": 0
+        },
+        {
+          "mode": "update",
+          "key": "mpt_weight_goal_yaw_error_weight",
+          "type": "double",
+          "access": "rw",
+          "value": 1000
+        },
+        {
+          "mode": "update",
+          "key": "option_debug_enable_pub_debug_marker",
+          "type": "bool",
+          "access": "rw",
+          "value": true
+        },
+        {
+          "mode": "update",
+          "key": "mpt_validation_max_lat_error",
+          "type": "double",
+          "access": "rw",
+          "value": 5
+        },
+        {
+          "mode": "update",
+          "key": "replan_max_path_shape_forward_lat_dist",
+          "type": "double",
+          "access": "rw",
+          "value": 0.1
+        },
+        {
+          "mode": "update",
+          "key": "mpt_option_steer_limit_constraint",
+          "type": "bool",
+          "access": "rw",
+          "value": false
+        },
+        {
+          "mode": "update",
+          "key": "replan_max_ego_moving_dist",
+          "type": "double",
+          "access": "rw",
+          "value": 5
+        },
+        {
+          "mode": "update",
+          "key": "mpt_clearance_hard_clearance_from_road",
+          "type": "double",
+          "access": "rw",
+          "value": 0
+        },
+        {
+          "mode": "update",
+          "key": "mpt_option_enable_manual_warm_start",
+          "type": "bool",
+          "access": "rw",
+          "value": false
+        },
+        {
+          "mode": "update",
+          "key": "mpt_common_delta_arc_length",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "mpt_collision_free_constraints_vehicle_circles_uniform_circle_num",
+          "type": "int",
+          "access": "rw",
+          "value": 3
+        },
+        {
+          "mode": "update",
+          "key": "option_debug_enable_calculation_time_info",
+          "type": "bool",
+          "access": "rw",
+          "value": false
+        },
+        {
+          "mode": "update",
+          "key": "mpt_collision_free_constraints_option_l_inf_norm",
+          "type": "bool",
+          "access": "rw",
+          "value": true
+        },
+        {
+          "mode": "update",
+          "key": "mpt_collision_free_constraints_vehicle_circles_uniform_circle_radius_ratio",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "mpt_common_num_points",
+          "type": "int",
+          "access": "rw",
+          "value": 100
+        },
+        {
+          "mode": "update",
+          "key": "mpt_avoidance_avoidance_cost_decrease_rate",
+          "type": "double",
+          "access": "rw",
+          "value": 0.05
+        },
+        {
+          "mode": "update",
+          "key": "option_enable_reset_prev_optimization",
+          "type": "bool",
+          "access": "rw",
+          "value": false
+        },
+        {
+          "mode": "update",
+          "key": "mpt_avoidance_weight_yaw_error_weight",
+          "type": "double",
+          "access": "rw",
+          "value": 10
+        },
+        {
+          "mode": "update",
+          "key": "mpt_collision_free_constraints_vehicle_circles_bicycle_model_front_radius_ratio",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "mpt_weight_soft_collision_free_weight",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "option_enable_outside_drivable_area_stop",
+          "type": "bool",
+          "access": "rw",
+          "value": false
+        },
+        {
+          "mode": "update",
+          "key": "mpt_weight_yaw_error_rate_weight",
+          "type": "double",
+          "access": "rw",
+          "value": 0
+        },
+        {
+          "mode": "update",
+          "key": "option_use_footprint_polygon_for_outside_drivable_area_check",
+          "type": "bool",
+          "access": "rw",
+          "value": false
+        },
+        {
+          "mode": "update",
+          "key": "mpt_avoidance_max_bound_fixing_time",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "mpt_collision_free_constraints_vehicle_circles_bicycle_model_rear_radius_ratio",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "mpt_avoidance_weight_steer_input_weight",
+          "type": "double",
+          "access": "rw",
+          "value": 100
+        },
+        {
+          "mode": "update",
+          "key": "mpt_option_enable_optimization_validation",
+          "type": "bool",
+          "access": "rw",
+          "value": false
+        },
+        {
+          "mode": "update",
+          "key": "mpt_clearance_soft_clearance_from_road",
+          "type": "double",
+          "access": "rw",
+          "value": 0.1
+        },
+        {
+          "mode": "update",
+          "key": "mpt_avoidance_avoidance_cost_band_length",
+          "type": "double",
+          "access": "rw",
+          "value": 5
+        },
+        {
+          "mode": "update",
+          "key": "mpt_weight_steer_input_weight",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "common_vehicle_stop_margin_outside_drivable_area",
+          "type": "double",
+          "access": "rw",
+          "value": 0
+        },
+        {
+          "mode": "update",
+          "key": "mpt_weight_goal_lat_error_weight",
+          "type": "double",
+          "access": "rw",
+          "value": 1000
+        },
+        {
+          "mode": "update",
+          "key": "mpt_avoidance_max_avoidance_cost",
+          "type": "double",
+          "access": "rw",
+          "value": 0.5
+        },
+        {
+          "mode": "update",
+          "key": "mpt_weight_steer_rate_weight",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "mpt_avoidance_avoidance_cost_margin",
+          "type": "double",
+          "access": "rw",
+          "value": 0
+        },
+        {
+          "mode": "update",
+          "key": "mpt_weight_terminal_yaw_error_weight",
+          "type": "double",
+          "access": "rw",
+          "value": 100
+        },
+        {
+          "mode": "update",
+          "key": "replan_max_delta_time_sec",
+          "type": "double",
+          "access": "rw",
+          "value": 0
+        },
+        {
+          "mode": "update",
+          "key": "mpt_weight_terminal_lat_error_weight",
+          "type": "double",
+          "access": "rw",
+          "value": 100
+        },
+        {
+          "mode": "update",
+          "key": "mpt_collision_free_constraints_option_hard_constraint",
+          "type": "bool",
+          "access": "rw",
+          "value": false
+        },
+        {
+          "mode": "update",
+          "key": "mpt_collision_free_constraints_vehicle_circles_method",
+          "type": "string",
+          "access": "rw",
+          "value": "fitting_uniform_circle"
+        },
+        {
+          "mode": "update",
+          "key": "option_debug_enable_debug_info",
+          "type": "bool",
+          "access": "rw",
+          "value": true
+        },
+        {
+          "mode": "update",
+          "key": "common_output_backward_traj_length",
+          "type": "double",
+          "access": "rw",
+          "value": 5
+        },
+        {
+          "mode": "update",
+          "key": "mpt_avoidance_max_longitudinal_margin_for_bound_violation",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "mpt_collision_free_constraints_vehicle_circles_fitting_uniform_circle_num",
+          "type": "int",
+          "access": "rw",
+          "value": 3
+        },
+        {
+          "mode": "update",
+          "key": "replan_max_path_shape_around_ego_lat_dist",
+          "type": "double",
+          "access": "rw",
+          "value": 2
+        },
+        {
+          "mode": "update",
+          "key": "mpt_option_visualize_sampling_num",
+          "type": "int",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "mpt_weight_lat_error_weight",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "mpt_option_enable_warm_start",
+          "type": "bool",
+          "access": "rw",
+          "value": false
+        },
+        {
+          "mode": "update",
+          "key": "replan_max_goal_moving_dist",
+          "type": "double",
+          "access": "rw",
+          "value": 15
+        },
+        {
+          "mode": "update",
+          "key": "mpt_collision_free_constraints_vehicle_circles_bicycle_model_num_for_calculation",
+          "type": "int",
+          "access": "rw",
+          "value": 3
+        },
+        {
+          "mode": "update",
+          "key": "option_enable_skip_optimization",
+          "type": "bool",
+          "access": "rw",
+          "value": false
+        },
+        {
+          "mode": "update",
+          "key": "common_output_delta_arc_length",
+          "type": "double",
+          "access": "rw",
+          "value": 0.5
+        },
+        {
+          "mode": "update",
+          "key": "mpt_avoidance_weight_lat_error_weight",
+          "type": "double",
+          "access": "rw",
+          "value": 0
+        },
+        {
+          "mode": "update",
+          "key": "mpt_avoidance_min_drivable_width",
+          "type": "double",
+          "access": "rw",
+          "value": 0.2
+        },
+        {
+          "mode": "update",
+          "key": "mpt_collision_free_constraints_option_soft_constraint",
+          "type": "bool",
+          "access": "rw",
+          "value": true
+        },
+        {
+          "mode": "update",
+          "key": "replan_max_path_shape_forward_lon_dist",
+          "type": "double",
+          "access": "rw",
+          "value": 100
+        },
+        {
+          "mode": "update",
+          "key": "ego_nearest_dist_threshold",
+          "type": "double",
+          "access": "rw",
+          "value": 3.0
+        },
+        {
+          "mode": "update",
+          "key": "ego_nearest_yaw_threshold",
+          "type": "double",
+          "access": "rw",
+          "value": 1.046
+        },
+        {
+          "mode": "update",
+          "key": "mpt_kinematics_optimization_center_offset",
+          "type": "double",
+          "access": "rw",
+          "value": 0.8
+        }
+      ]
+    }
+  ]
+}

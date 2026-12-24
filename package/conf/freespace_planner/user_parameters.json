@@ -1,0 +1,360 @@
+{
+  "version": "0.4.0",
+  "dataspaces": [
+    {
+      "space_name": "planning__freespace_planner",
+      "data": [
+        {
+          "mode": "update",
+          "key": "astar_distance_heuristic_weight",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "th_course_out_distance_m",
+          "type": "double",
+          "access": "rw",
+          "value": 3.0
+        },
+        {
+          "mode": "update",
+          "key": "th_arrived_distance_m",
+          "type": "double",
+          "access": "rw",
+          "value": 3.0
+        },
+        {
+          "mode": "update",
+          "key": "th_stopped_velocity_mps",
+          "type": "double",
+          "access": "rw",
+          "value": 0.01
+        },
+        {
+          "mode": "update",
+          "key": "rrtstar_margin",
+          "type": "double",
+          "access": "rw",
+          "value": 0.1
+        },
+        {
+          "mode": "update",
+          "key": "reverse_weight",
+          "type": "double",
+          "access": "rw",
+          "value": 2.5
+        },
+        {
+          "mode": "update",
+          "key": "replan_when_obstacle_found",
+          "type": "bool",
+          "access": "rw",
+          "value": false
+        },
+        {
+          "mode": "update",
+          "key": "time_limit",
+          "type": "double",
+          "access": "rw",
+          "value": 30000.0
+        },
+        {
+          "mode": "update",
+          "key": "maximum_turning_radius",
+          "type": "double",
+          "access": "rw",
+          "value": 16
+        },
+        {
+          "mode": "update",
+          "key": "curve_weight",
+          "type": "double",
+          "access": "rw",
+          "value": 1.2
+        },
+        {
+          "mode": "update",
+          "key": "rrtstar_enable_update",
+          "type": "bool",
+          "access": "rw",
+          "value": true
+        },
+        {
+          "mode": "update",
+          "key": "planning_algorithm",
+          "type": "string",
+          "access": "rw",
+          "value": "astar"
+        },
+        {
+          "mode": "update",
+          "key": "waypoints_velocity",
+          "type": "double",
+          "access": "rw",
+          "value": 8.0
+        },
+        {
+          "mode": "update",
+          "key": "rrtstar_neighbour_radius",
+          "type": "double",
+          "access": "rw",
+          "value": 8
+        },
+        {
+          "mode": "update",
+          "key": "th_stopped_time_sec",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "turning_radius_size",
+          "type": "int",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "vehicle_shape_margin_m",
+          "type": "double",
+          "access": "rw",
+          "value": 1.0
+        },
+        {
+          "mode": "update",
+          "key": "rrtstar_use_informed_sampling",
+          "type": "bool",
+          "access": "rw",
+          "value": true
+        },
+        {
+          "mode": "update",
+          "key": "theta_size",
+          "type": "int",
+          "access": "rw",
+          "value": 144
+        },
+        {
+          "mode": "update",
+          "key": "replan_when_course_out",
+          "type": "bool",
+          "access": "rw",
+          "value": false
+        },
+        {
+          "mode": "update",
+          "key": "astar_only_behind_solutions",
+          "type": "bool",
+          "access": "rw",
+          "value": false
+        },
+        {
+          "mode": "update",
+          "key": "obstacle_threshold",
+          "type": "int",
+          "access": "rw",
+          "value": 100
+        },
+        {
+          "mode": "update",
+          "key": "update_rate",
+          "type": "double",
+          "access": "rw",
+          "value": 10
+        },
+        {
+          "mode": "update",
+          "key": "angle_goal_range",
+          "type": "double",
+          "access": "rw",
+          "value": 6
+        },
+        {
+          "mode": "update",
+          "key": "minimum_turning_radius",
+          "type": "double",
+          "access": "rw",
+          "value": 16
+        },
+        {
+          "mode": "update",
+          "key": "rrtstar_max_planning_time",
+          "type": "double",
+          "access": "rw",
+          "value": 150
+        },
+        {
+          "mode": "update",
+          "key": "lateral_goal_range",
+          "type": "double",
+          "access": "rw",
+          "value": 0.5
+        },
+        {
+          "mode": "update",
+          "key": "longitudinal_goal_range",
+          "type": "double",
+          "access": "rw",
+          "value": 2
+        },
+        {
+          "mode": "update",
+          "key": "astar_use_back",
+          "type": "bool",
+          "access": "rw",
+          "value": true
+        },
+        {
+          "mode": "update",
+          "key": "sqp_fem_weight_fem_pos_deviation",
+          "type": "double",
+          "access": "rw",
+          "value": 1000000000
+        },
+        {
+          "mode": "update",
+          "key": "sqp_fem_weight_path_length",
+          "type": "double",
+          "access": "rw",
+          "value": -200000
+        },
+        {
+          "mode": "update",
+          "key": "sqp_fem_weight_ref_deviation",
+          "type": "double",
+          "access": "rw",
+          "value": 10000
+        },
+        {
+          "mode": "update",
+          "key": "Length_line_segment",
+          "type": "double",
+          "access": "rw",
+          "value": 5.0
+        },
+        {
+          "mode": "update",
+          "key": "sqp_fem_weight_curvature_constraint_slack_var",
+          "type": "double",
+          "access": "rw",
+          "value": 0
+        },
+        {
+          "mode": "update",
+          "key": "sqp_min_radius",
+          "type": "double",
+          "access": "rw",
+          "value": 16.0
+        },
+        {
+          "mode": "update",
+          "key": "sqp_fem_max_iter",
+          "type": "int",
+          "access": "rw",
+          "value": 8000
+        },
+        {
+          "mode": "update",
+          "key": "sqp_fem_time_limit",
+          "type": "double",
+          "access": "rw",
+          "value": 0
+        },
+        {
+          "mode": "update",
+          "key": "sqp_fem_verbose",
+          "type": "bool",
+          "access": "rw",
+          "value": false
+        },
+        {
+          "mode": "update",
+          "key": "sqp_fem_scaled_termination",
+          "type": "bool",
+          "access": "rw",
+          "value": true
+        },
+        {
+          "mode": "update",
+          "key": "sqp_fem_warm_start",
+          "type": "bool",
+          "access": "rw",
+          "value": true
+        },
+        {
+          "mode": "update",
+          "key": "sqp_pen_max_iter",
+          "type": "int",
+          "access": "rw",
+          "value": 100
+        },
+        {
+          "mode": "update",
+          "key": "sqp_sub_max_iter",
+          "type": "int",
+          "access": "rw",
+          "value": 100
+        },
+        {
+          "mode": "update",
+          "key": "sqp_ftol",
+          "type": "double",
+          "access": "rw",
+          "value": 0.001
+        },
+        {
+          "mode": "update",
+          "key": "sqp_ctol",
+          "type": "double",
+          "access": "rw",
+          "value": 0.01
+        },
+        {
+          "mode": "update",
+          "key": "sqp_fem_bounds_around_refs_range",
+          "type": "double",
+          "access": "rw",
+          "value": 1.0
+        },
+        {
+          "mode": "update",
+          "key": "is_smoother",
+          "type": "bool",
+          "access": "rw",
+          "value": true
+        },
+        {
+          "mode": "update",
+          "key": "lift_velocity",
+          "type": "double",
+          "access": "rw",
+          "value": 5.0
+        },
+        {
+          "mode": "update",
+          "key": "waypoints_backward_velocity",
+          "type": "double",
+          "access": "rw",
+          "value": 5.0
+        },
+        {
+          "mode": "update",
+          "key": "is_showing_debug_info_",
+          "type": "bool",
+          "access": "rw",
+          "value": false
+        },
+        {
+          "mode": "update",
+          "key": "gear_shift_penalty",
+          "type": "double",
+          "access": "rw",
+          "value": 0.05
+        }
+      ]
+    }
+  ]
+}

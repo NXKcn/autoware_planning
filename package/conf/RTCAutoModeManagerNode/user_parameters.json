@@ -1,0 +1,38 @@
+{
+  "version": "0.4.0",
+  "dataspaces": [
+    {
+      "space_name": "planning__RTCAutoModeManagerNode",
+      "data": [
+        {
+          "mode": "update",
+          "key": "module_list",
+          "type": "array_string",
+          "access": "rw",
+          "value": [
+            "lane_change_left",
+            "lane_change_right",
+            "avoidance_left",
+            "avoidance_right",
+            "pull_over",
+            "pull_out"
+          ]
+        },
+        {
+          "mode": "update",
+          "key": "default_enable_list",
+          "type": "array_string",
+          "access": "rw",
+          "value": [
+            "lane_change_left",
+            "lane_change_right",
+            "avoidance_left",
+            "avoidance_right",
+            "pull_over",
+            "pull_out"
+          ]
+        }
+      ]
+    }
+  ]
+}

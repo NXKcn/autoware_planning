@@ -1,0 +1,21 @@
+{
+    "name": "mission_planner",
+    "version": "1.0.0",
+    "description": "",
+    "dependency_paths": [],
+    "dependencies": [
+        "acos_rt",
+        "orocos-kdl",
+        "libeigen3-dev",
+        "transform_frame_ac",
+        "lanelet2_extension",
+        "migration_utils",
+        "motion_utils",
+        "interpolation",
+        "route_handler",
+        "lanelet2",
+        "tier4_autoware_utils",
+        "vehicle_info_util",
+        "libacos_csclient"
+    ]
+}

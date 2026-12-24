@@ -1,0 +1,8 @@
+{
+    "name": "rtc_auto_mode_manager",
+    "version": "1.0.0",
+    "dependency_paths": [],
+    "dependencies": [
+        "libacos_csclient"
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "name": "planning_error_monitor",
+    "version": "1.0.0",
+    "description": "",
+    "dependency_paths": [],
+    "dependencies": [
+        "libacos_csclient",
+        "tier4_autoware_utils",
+        "diagnostic_updater",
+        "migration_utils"
+    ]
+}

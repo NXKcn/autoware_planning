@@ -1,0 +1,521 @@
+{
+  "version": "0.4.0",
+  "dataspaces": [
+    {
+      "space_name": "planning__obstacle_stop_planner",
+      "data": [
+        {
+          "mode": "update",
+          "key": "adaptive_cruise_control_emergency_stop_acceleration",
+          "type": "double",
+          "access": "rw",
+          "value": -5
+        },
+        {
+          "mode": "update",
+          "key": "normal_min_acc",
+          "type": "double",
+          "access": "rw",
+          "value": -0.5
+        },
+        {
+          "mode": "update",
+          "key": "adaptive_cruise_control_use_time_compensation_to_calc_distance",
+          "type": "bool",
+          "access": "rw",
+          "value": true
+        },
+        {
+          "mode": "update",
+          "key": "slow_down_planner_slow_down_section_longitudinal_forward_margin",
+          "type": "double",
+          "access": "rw",
+          "value": 5
+        },
+        {
+          "mode": "update",
+          "key": "adaptive_cruise_control_obstacle_velocity_thresh_to_start_acc",
+          "type": "double",
+          "access": "rw",
+          "value": 1.5
+        },
+        {
+          "mode": "update",
+          "key": "adaptive_cruise_control_min_dist_stop",
+          "type": "double",
+          "access": "rw",
+          "value": 4
+        },
+        {
+          "mode": "update",
+          "key": "adaptive_cruise_control_p_coefficient_negative",
+          "type": "double",
+          "access": "rw",
+          "value": 0.3
+        },
+        {
+          "mode": "update",
+          "key": "adaptive_cruise_control_use_pcl_to_estimate_vel",
+          "type": "bool",
+          "access": "rw",
+          "value": true
+        },
+        {
+          "mode": "update",
+          "key": "slow_down_planner_constraints_jerk_span",
+          "type": "double",
+          "access": "rw",
+          "value": -0.01
+        },
+        {
+          "mode": "update",
+          "key": "adaptive_cruise_control_obstacle_velocity_thresh_to_stop_acc",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "adaptive_cruise_control_p_coefficient_positive",
+          "type": "double",
+          "access": "rw",
+          "value": 0.1
+        },
+        {
+          "mode": "update",
+          "key": "slow_down_planner_consider_constraints",
+          "type": "bool",
+          "access": "rw",
+          "value": false
+        },
+        {
+          "mode": "update",
+          "key": "adaptive_cruise_control_min_standard_acceleration",
+          "type": "double",
+          "access": "rw",
+          "value": -1
+        },
+        {
+          "mode": "update",
+          "key": "adaptive_cruise_control_object_polygon_length_margin",
+          "type": "double",
+          "access": "rw",
+          "value": 2
+        },
+        {
+          "mode": "update",
+          "key": "adaptive_cruise_control_thresh_vel_to_stop",
+          "type": "double",
+          "access": "rw",
+          "value": 1.5
+        },
+        {
+          "mode": "update",
+          "key": "adaptive_cruise_control_max_standard_acceleration",
+          "type": "double",
+          "access": "rw",
+          "value": 0.5
+        },
+        {
+          "mode": "update",
+          "key": "limit_max_acc",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "slow_down_planner_detection_area_lateral_margin",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "slow_down_planner_acceleration_threshold_decel_complete",
+          "type": "double",
+          "access": "rw",
+          "value": 0.1
+        },
+        {
+          "mode": "update",
+          "key": "adaptive_cruise_control_valid_estimated_vel_min",
+          "type": "double",
+          "access": "rw",
+          "value": -20
+        },
+        {
+          "mode": "update",
+          "key": "adaptive_cruise_control_rough_velocity_rate",
+          "type": "double",
+          "access": "rw",
+          "value": 0.9
+        },
+        {
+          "mode": "update",
+          "key": "stop_planner_stop_position_hold_stop_margin_distance",
+          "type": "double",
+          "access": "rw",
+          "value": 0
+        },
+        {
+          "mode": "update",
+          "key": "slow_down_planner_target_velocity_max_slow_down_velocity",
+          "type": "double",
+          "access": "rw",
+          "value": 1.38
+        },
+        {
+          "mode": "update",
+          "key": "adaptive_cruise_control_d_coefficient_negative",
+          "type": "double",
+          "access": "rw",
+          "value": 0.2
+        },
+        {
+          "mode": "update",
+          "key": "slow_down_planner_slow_down_section_longitudinal_backward_margin",
+          "type": "double",
+          "access": "rw",
+          "value": 5
+        },
+        {
+          "mode": "update",
+          "key": "adaptive_cruise_control_emergency_stop_idling_time",
+          "type": "double",
+          "access": "rw",
+          "value": 0.5
+        },
+        {
+          "mode": "update",
+          "key": "max_velocity",
+          "type": "double",
+          "access": "rw",
+          "value": 20
+        },
+        {
+          "mode": "update",
+          "key": "stop_planner_detection_area_step_length",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "adaptive_cruise_control_valid_vel_que_time",
+          "type": "double",
+          "access": "rw",
+          "value": 0.5
+        },
+        {
+          "mode": "update",
+          "key": "adaptive_cruise_control_standard_idling_time",
+          "type": "double",
+          "access": "rw",
+          "value": 0.5
+        },
+        {
+          "mode": "update",
+          "key": "adaptive_cruise_control_min_dist_standard",
+          "type": "double",
+          "access": "rw",
+          "value": 4
+        },
+        {
+          "mode": "update",
+          "key": "adaptive_cruise_control_valid_estimated_vel_diff_time",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "adaptive_cruise_control_use_rough_velocity_estimation",
+          "type": "bool",
+          "access": "rw",
+          "value": false
+        },
+        {
+          "mode": "update",
+          "key": "slow_down_planner_slow_down_section_longitudinal_margin_span",
+          "type": "double",
+          "access": "rw",
+          "value": -0.1
+        },
+        {
+          "mode": "update",
+          "key": "slow_down_planner_slow_down_section_min_longitudinal_forward_margin",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "adaptive_cruise_control_object_polygon_width_margin",
+          "type": "double",
+          "access": "rw",
+          "value": 0.5
+        },
+        {
+          "mode": "update",
+          "key": "adaptive_cruise_control_lowpass_gain_of_upper_velocity",
+          "type": "double",
+          "access": "rw",
+          "value": 0.75
+        },
+        {
+          "mode": "update",
+          "key": "slow_down_planner_constraints_jerk_min_slow_down",
+          "type": "double",
+          "access": "rw",
+          "value": -0.3
+        },
+        {
+          "mode": "update",
+          "key": "normal_max_acc",
+          "type": "double",
+          "access": "rw",
+          "value": 0.5
+        },
+        {
+          "mode": "update",
+          "key": "adaptive_cruise_control_consider_obj_velocity",
+          "type": "bool",
+          "access": "rw",
+          "value": true
+        },
+        {
+          "mode": "update",
+          "key": "slow_down_planner_target_velocity_min_slow_down_velocity",
+          "type": "double",
+          "access": "rw",
+          "value": 0.28
+        },
+        {
+          "mode": "update",
+          "key": "normal_max_jerk",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "slow_down_planner_velocity_threshold_decel_complete",
+          "type": "double",
+          "access": "rw",
+          "value": 0.2
+        },
+        {
+          "mode": "update",
+          "key": "slow_down_planner_constraints_jerk_start",
+          "type": "double",
+          "access": "rw",
+          "value": -0.1
+        },
+        {
+          "mode": "update",
+          "key": "adaptive_cruise_control_d_coefficient_positive",
+          "type": "double",
+          "access": "rw",
+          "value": 0
+        },
+        {
+          "mode": "update",
+          "key": "limit_min_acc",
+          "type": "double",
+          "access": "rw",
+          "value": -2.5
+        },
+        {
+          "mode": "update",
+          "key": "stop_planner_detection_area_extend_distance",
+          "type": "double",
+          "access": "rw",
+          "value": 0
+        },
+        {
+          "mode": "update",
+          "key": "stop_planner_detection_area_lateral_margin",
+          "type": "double",
+          "access": "rw",
+          "value": 0
+        },
+        {
+          "mode": "update",
+          "key": "adaptive_cruise_control_use_object_to_estimate_vel",
+          "type": "bool",
+          "access": "rw",
+          "value": true
+        },
+        {
+          "mode": "update",
+          "key": "adaptive_cruise_control_margin_rate_to_change_vel",
+          "type": "double",
+          "access": "rw",
+          "value": 0.3
+        },
+        {
+          "mode": "update",
+          "key": "stop_planner_stop_position_min_longitudinal_margin",
+          "type": "double",
+          "access": "rw",
+          "value": 2
+        },
+        {
+          "mode": "update",
+          "key": "enable_slow_down",
+          "type": "bool",
+          "access": "rw",
+          "value": false
+        },
+        {
+          "mode": "update",
+          "key": "adaptive_cruise_control_obstacle_emergency_stop_acceleration",
+          "type": "double",
+          "access": "rw",
+          "value": -5
+        },
+        {
+          "mode": "update",
+          "key": "hunting_threshold",
+          "type": "double",
+          "access": "rw",
+          "value": 0.5
+        },
+        {
+          "mode": "update",
+          "key": "stop_planner_stop_position_max_longitudinal_margin",
+          "type": "double",
+          "access": "rw",
+          "value": 5
+        },
+        {
+          "mode": "update",
+          "key": "normal_min_jerk",
+          "type": "double",
+          "access": "rw",
+          "value": -0.5
+        },
+        {
+          "mode": "update",
+          "key": "limit_max_jerk",
+          "type": "double",
+          "access": "rw",
+          "value": 1.5
+        },
+        {
+          "mode": "update",
+          "key": "slow_down_planner_target_velocity_slow_down_velocity",
+          "type": "double",
+          "access": "rw",
+          "value": 1.38
+        },
+        {
+          "mode": "update",
+          "key": "adaptive_cruise_control_obstacle_min_standard_acceleration",
+          "type": "double",
+          "access": "rw",
+          "value": -1.5
+        },
+        {
+          "mode": "update",
+          "key": "adaptive_cruise_control_valid_estimated_vel_max",
+          "type": "double",
+          "access": "rw",
+          "value": 20
+        },
+        {
+          "mode": "update",
+          "key": "limit_min_jerk",
+          "type": "double",
+          "access": "rw",
+          "value": -1.5
+        },
+        {
+          "mode": "update",
+          "key": "ego_nearest_dist_threshold",
+          "type": "double",
+          "access": "rw",
+          "value": 3
+        },
+        {
+          "mode": "update",
+          "key": "ego_nearest_yaw_threshold",
+          "type": "double",
+          "access": "rw",
+          "value": 1.046
+        },
+        {
+          "mode": "update",
+          "key": "stop_planner_stop_position_lift_position_distance",
+          "type": "double",
+          "access": "rw",
+          "value": 5
+        },
+        {
+          "mode": "update",
+          "key": "stop_planner_stop_position_backward_max_longitudinal_margin",
+          "type": "double",
+          "access": "rw",
+          "value": 5
+        },
+        {
+          "mode": "update",
+          "key": "stop_planner_stop_position_backward_min_longitudinal_margin",
+          "type": "double",
+          "access": "rw",
+          "value": 2
+        },
+        {
+          "mode": "update",
+          "key": "stop_planner_stop_position_dist_poil_bank_wall",
+          "type": "double",
+          "access": "rw",
+          "value": 0
+        },
+        {
+          "mode": "update",
+          "key": "stop_planner_stop_position_arrival_check_lift_distance",
+          "type": "double",
+          "access": "rw",
+          "value": 1.5
+        },
+        {
+          "mode": "update",
+          "key": "stop_planner_debug_is_showing_debug_info_",
+          "type": "bool",
+          "access": "rw",
+          "value": false
+        },
+        {
+          "mode": "update",
+          "key": "stop_planner_stop_position_safety_margin",
+          "type": "double",
+          "access": "rw",
+          "value": 0
+        },
+        {
+          "mode": "update",
+          "key": "stop_planner_stop_position_if_use_backward_stop_distance",
+          "type": "bool",
+          "access": "rw",
+          "value": false
+        },
+        {
+          "mode": "update",
+          "key": "stop_planner_arrival_check_distance",
+          "type": "double",
+          "access": "rw",
+          "value": 3
+        },
+        {
+          "mode": "update",
+          "key": "stop_planner_debug_backward_obstacle_label",
+          "type": "int",
+          "access": "rw",
+          "value": 8
+        }
+      ]
+    }
+  ]
+}

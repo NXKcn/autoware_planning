@@ -1,0 +1,215 @@
+{
+  "version": "0.4.0",
+  "dataspaces": [
+    {
+      "space_name": "planning__obstacle_velocity_limiter",
+      "data": [
+        {
+          "mode": "update",
+          "key": "trajectory_preprocessing_start_distance",
+          "type": "double",
+          "access": "rw",
+          "value": 0
+        },
+        {
+          "mode": "update",
+          "key": "obstacles_dynamic_obstacles_buffer",
+          "type": "double",
+          "access": "rw",
+          "value": 1.5
+        },
+        {
+          "mode": "update",
+          "key": "obstacles_occupancy_grid_threshold",
+          "type": "int",
+          "access": "rw",
+          "value": 60
+        },
+        {
+          "mode": "update",
+          "key": "simulation_distance_method",
+          "type": "string",
+          "access": "rw",
+          "value": "exact"
+        },
+        {
+          "mode": "update",
+          "key": "trajectory_preprocessing_max_length",
+          "type": "double",
+          "access": "rw",
+          "value": 100
+        },
+        {
+          "mode": "update",
+          "key": "simulation_steering_offset",
+          "type": "double",
+          "access": "rw",
+          "value": 0.01
+        },
+        {
+          "mode": "update",
+          "key": "obstacles_dynamic_source",
+          "type": "string",
+          "access": "rw",
+          "value": "static_only"
+        },
+        {
+          "mode": "update",
+          "key": "obstacles_filter_envelope",
+          "type": "bool",
+          "access": "rw",
+          "value": false
+        },
+        {
+          "mode": "update",
+          "key": "obstacles_static_map_tags",
+          "type": "array_string",
+          "access": "rw",
+          "value": [
+            "- guard_rail"
+          ]
+        },
+        {
+          "mode": "update",
+          "key": "obstacles_ignore_extra_distance",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "obstacles_ignore_obstacles_on_path",
+          "type": "bool",
+          "access": "rw",
+          "value": false
+        },
+        {
+          "mode": "update",
+          "key": "min_ttc",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "trajectory_preprocessing_max_duration",
+          "type": "double",
+          "access": "rw",
+          "value": 10
+        },
+        {
+          "mode": "update",
+          "key": "obstacles_rtree_min_segments",
+          "type": "int",
+          "access": "rw",
+          "value": 1600
+        },
+        {
+          "mode": "update",
+          "key": "trajectory_preprocessing_downsample_factor",
+          "type": "int",
+          "access": "rw",
+          "value": 10
+        },
+        {
+          "mode": "update",
+          "key": "simulation_model",
+          "type": "string",
+          "access": "rw",
+          "value": "particle"
+        },
+        {
+          "mode": "update",
+          "key": "obstacles_dynamic_obstacles_min_vel",
+          "type": "double",
+          "access": "rw",
+          "value": 0.5
+        },
+        {
+          "mode": "update",
+          "key": "min_adjusted_velocity",
+          "type": "double",
+          "access": "rw",
+          "value": 2.5
+        },
+        {
+          "mode": "update",
+          "key": "trajectory_preprocessing_calculate_steering_angles",
+          "type": "bool",
+          "access": "rw",
+          "value": false
+        },
+        {
+          "mode": "update",
+          "key": "distance_buffer",
+          "type": "double",
+          "access": "rw",
+          "value": 0
+        },
+        {
+          "mode": "update",
+          "key": "obstacles_rtree_min_points",
+          "type": "int",
+          "access": "rw",
+          "value": 500
+        },
+        {
+          "mode": "update",
+          "key": "max_deceleration",
+          "type": "double",
+          "access": "rw",
+          "value": 2
+        },
+        {
+          "mode": "update",
+          "key": "simulation_nb_points",
+          "type": "int",
+          "access": "rw",
+          "value": 5
+        },
+        {
+          "mode": "update",
+          "key": "max_velocity",
+          "type": "double",
+          "access": "rw",
+          "value": 5.0
+        },
+        {
+          "mode": "update",
+          "key": "min_acceleration",
+          "type": "double",
+          "access": "rw",
+          "value": -0.5
+        },
+        {
+          "mode": "update",
+          "key": "min_jerk",
+          "type": "double",
+          "access": "rw",
+          "value": -1
+        },
+        {
+          "mode": "update",
+          "key": "ignore_distance_min",
+          "type": "double",
+          "access": "rw",
+          "value": 1.0
+        },
+        {
+          "mode": "update",
+          "key": "ignore_distance_max",
+          "type": "double",
+          "access": "rw",
+          "value": 5.0
+        },
+        {
+          "mode": "update",
+          "key": "distance_1",
+          "type": "double",
+          "access": "rw",
+          "value": 3.5
+        }
+      ]
+    }
+  ]
+}

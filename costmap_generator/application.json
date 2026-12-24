@@ -1,0 +1,26 @@
+{
+    "name": "costmap_generator",
+    "version": "1.0.0",
+    "description": "",
+    "dependency_paths": [],
+    "dependencies": [
+        "acos_rt",
+        "orocos-kdl",
+        "libeigen3-dev",
+        "libboost-all-dev",
+        "libopencv-dev",
+        "transform_frame_ac",
+        "lanelet2_extension",
+        "migration_utils",
+        "motion_utils",
+        "grid_map_acos",
+        "grid_map_cv",
+        "pcl_conversions",
+        "pcl_ros",
+        "autoware_auto_tf2",
+        "autoware_auto_common",
+        "libacos_csclient",
+        "route_handler",
+        "scenario_selector"
+    ]
+}

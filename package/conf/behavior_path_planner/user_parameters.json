@@ -1,0 +1,1333 @@
+{
+  "version": "0.4.0",
+  "dataspaces": [
+    {
+      "space_name": "planning__behavior_path_planner",
+      "data": [
+        {
+          "mode": "update",
+          "key": "avoidance_longitudinal_collision_margin_time",
+          "type": "double",
+          "access": "rw",
+          "value": 0
+        },
+        {
+          "mode": "update",
+          "key": "side_shift_min_shifting_distance",
+          "type": "double",
+          "access": "rw",
+          "value": 5
+        },
+        {
+          "mode": "update",
+          "key": "turn_signal_intersection_search_distance",
+          "type": "double",
+          "access": "rw",
+          "value": 30
+        },
+        {
+          "mode": "update",
+          "key": "pull_over_arc_path_interval",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "pull_out_lane_departure_margin",
+          "type": "double",
+          "access": "rw",
+          "value": 0.2
+        },
+        {
+          "mode": "update",
+          "key": "avoidance_min_avoidance_distance",
+          "type": "double",
+          "access": "rw",
+          "value": 10
+        },
+        {
+          "mode": "update",
+          "key": "avoidance_max_avoidance_acceleration",
+          "type": "double",
+          "access": "rw",
+          "value": 0.5
+        },
+        {
+          "mode": "update",
+          "key": "pull_over_goal_search_interval",
+          "type": "double",
+          "access": "rw",
+          "value": 2
+        },
+        {
+          "mode": "update",
+          "key": "avoidance_longitudinal_collision_margin_min_distance",
+          "type": "double",
+          "access": "rw",
+          "value": 0
+        },
+        {
+          "mode": "update",
+          "key": "pull_over_forward_goal_search_length",
+          "type": "double",
+          "access": "rw",
+          "value": 20
+        },
+        {
+          "mode": "update",
+          "key": "avoidance_target_object_motorcycle",
+          "type": "bool",
+          "access": "rw",
+          "value": false
+        },
+        {
+          "mode": "update",
+          "key": "avoidance_target_object_bus",
+          "type": "bool",
+          "access": "rw",
+          "value": false
+        },
+        {
+          "mode": "update",
+          "key": "pull_over_object_recognition_collision_check_margin",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "pull_over_stop_time",
+          "type": "double",
+          "access": "rw",
+          "value": 2
+        },
+        {
+          "mode": "update",
+          "key": "backward_length_buffer_for_end_of_lane",
+          "type": "double",
+          "access": "rw",
+          "value": 5
+        },
+        {
+          "mode": "update",
+          "key": "lane_change_lane_change_sampling_num",
+          "type": "int",
+          "access": "rw",
+          "value": 10
+        },
+        {
+          "mode": "update",
+          "key": "avoidance_target_object_unknown",
+          "type": "bool",
+          "access": "rw",
+          "value": false
+        },
+        {
+          "mode": "update",
+          "key": "pull_over_pull_over_sampling_num",
+          "type": "int",
+          "access": "rw",
+          "value": 4
+        },
+        {
+          "mode": "update",
+          "key": "avoidance_resample_interval_for_planning",
+          "type": "double",
+          "access": "rw",
+          "value": 0.3
+        },
+        {
+          "mode": "update",
+          "key": "pull_over_obstacle_threshold",
+          "type": "int",
+          "access": "rw",
+          "value": 60
+        },
+        {
+          "mode": "update",
+          "key": "avoidance_max_left_shift_length",
+          "type": "double",
+          "access": "rw",
+          "value": 5
+        },
+        {
+          "mode": "update",
+          "key": "pull_over_enable_arc_forward_parking",
+          "type": "bool",
+          "access": "rw",
+          "value": true
+        },
+        {
+          "mode": "update",
+          "key": "pull_over_min_stop_distance",
+          "type": "double",
+          "access": "rw",
+          "value": 5
+        },
+        {
+          "mode": "update",
+          "key": "pull_out_th_arrived_distance",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "side_shift_drivable_area_right_bound_offset",
+          "type": "double",
+          "access": "rw",
+          "value": 0
+        },
+        {
+          "mode": "update",
+          "key": "pull_over_backward_parking_velocity",
+          "type": "double",
+          "access": "rw",
+          "value": -1.38
+        },
+        {
+          "mode": "update",
+          "key": "avoidance_turn_signal_on_swerving",
+          "type": "bool",
+          "access": "rw",
+          "value": true
+        },
+        {
+          "mode": "update",
+          "key": "pull_over_th_arrived_distance",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "pull_out_pull_out_max_steer_angle",
+          "type": "double",
+          "access": "rw",
+          "value": 0.26
+        },
+        {
+          "mode": "update",
+          "key": "lateral_distance_max_threshold",
+          "type": "double",
+          "access": "rw",
+          "value": 2
+        },
+        {
+          "mode": "update",
+          "key": "pull_over_forward_parking_lane_departure_margin",
+          "type": "double",
+          "access": "rw",
+          "value": 0
+        },
+        {
+          "mode": "update",
+          "key": "side_shift_drivable_area_left_bound_offset",
+          "type": "double",
+          "access": "rw",
+          "value": 0
+        },
+        {
+          "mode": "update",
+          "key": "turn_signal_shift_length_threshold",
+          "type": "double",
+          "access": "rw",
+          "value": 0.3
+        },
+        {
+          "mode": "update",
+          "key": "avoidance_lateral_collision_margin",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "pull_over_minimum_lateral_jerk",
+          "type": "double",
+          "access": "rw",
+          "value": 0.5
+        },
+        {
+          "mode": "update",
+          "key": "pull_out_pull_out_finish_judge_buffer",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "pull_over_pull_over_minimum_velocity",
+          "type": "double",
+          "access": "rw",
+          "value": 1.38
+        },
+        {
+          "mode": "update",
+          "key": "pull_over_print_debug_info",
+          "type": "bool",
+          "access": "rw",
+          "value": false
+        },
+        {
+          "mode": "update",
+          "key": "pull_over_backward_goal_search_length",
+          "type": "double",
+          "access": "rw",
+          "value": 20
+        },
+        {
+          "mode": "update",
+          "key": "pull_over_hazard_on_threshold_velocity",
+          "type": "double",
+          "access": "rw",
+          "value": 0.5
+        },
+        {
+          "mode": "update",
+          "key": "avoidance_resample_interval_for_output",
+          "type": "double",
+          "access": "rw",
+          "value": 4
+        },
+        {
+          "mode": "update",
+          "key": "lane_change_minimum_lane_change_prepare_distance",
+          "type": "double",
+          "access": "rw",
+          "value": 4
+        },
+        {
+          "mode": "update",
+          "key": "lane_change_minimum_lane_change_velocity",
+          "type": "double",
+          "access": "rw",
+          "value": 5.6
+        },
+        {
+          "mode": "update",
+          "key": "lane_change_maximum_deceleration",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "minimum_lane_change_length",
+          "type": "double",
+          "access": "rw",
+          "value": 12
+        },
+        {
+          "mode": "update",
+          "key": "forward_path_length",
+          "type": "double",
+          "access": "rw",
+          "value": 400
+        },
+        {
+          "mode": "update",
+          "key": "avoidance_object_check_forward_distance",
+          "type": "double",
+          "access": "rw",
+          "value": 150
+        },
+        {
+          "mode": "update",
+          "key": "pull_over_enable_goal_research",
+          "type": "bool",
+          "access": "rw",
+          "value": true
+        },
+        {
+          "mode": "update",
+          "key": "path_interval",
+          "type": "double",
+          "access": "rw",
+          "value": 2
+        },
+        {
+          "mode": "update",
+          "key": "avoidance_publish_debug_marker",
+          "type": "bool",
+          "access": "rw",
+          "value": true
+        },
+        {
+          "mode": "update",
+          "key": "avoidance_enable_avoidance_over_opposite_direction",
+          "type": "bool",
+          "access": "rw",
+          "value": false
+        },
+        {
+          "mode": "update",
+          "key": "pull_over_before_pull_over_straight_distance",
+          "type": "double",
+          "access": "rw",
+          "value": 5
+        },
+        {
+          "mode": "update",
+          "key": "pull_out_drivable_area_right_bound_offset",
+          "type": "double",
+          "access": "rw",
+          "value": 0
+        },
+        {
+          "mode": "update",
+          "key": "expected_rear_deceleration",
+          "type": "double",
+          "access": "rw",
+          "value": -1.0
+        },
+        {
+          "mode": "update",
+          "key": "avoidance_avoidance_execution_lateral_threshold",
+          "type": "double",
+          "access": "rw",
+          "value": 0.499
+        },
+        {
+          "mode": "update",
+          "key": "lane_following_lane_change_prepare_duration",
+          "type": "double",
+          "access": "rw",
+          "value": 2
+        },
+        {
+          "mode": "update",
+          "key": "lane_change_prepare_phase_ignore_target_speed_thresh",
+          "type": "double",
+          "access": "rw",
+          "value": 0.1
+        },
+        {
+          "mode": "update",
+          "key": "refine_goal_search_radius_range",
+          "type": "double",
+          "access": "rw",
+          "value": 30.0
+        },
+        {
+          "mode": "update",
+          "key": "pull_over_drivable_area_left_bound_offset",
+          "type": "double",
+          "access": "rw",
+          "value": 0
+        },
+        {
+          "mode": "update",
+          "key": "lane_change_drivable_area_right_bound_offset",
+          "type": "double",
+          "access": "rw",
+          "value": 0
+        },
+        {
+          "mode": "update",
+          "key": "avoidance_target_object_pedestrian",
+          "type": "bool",
+          "access": "rw",
+          "value": true
+        },
+        {
+          "mode": "update",
+          "key": "pull_over_max_lateral_offset",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "pull_over_pull_over_duration",
+          "type": "double",
+          "access": "rw",
+          "value": 2
+        },
+        {
+          "mode": "update",
+          "key": "pull_over_decide_path_distance",
+          "type": "double",
+          "access": "rw",
+          "value": 10
+        },
+        {
+          "mode": "update",
+          "key": "avoidance_object_last_seen_threshold",
+          "type": "double",
+          "access": "rw",
+          "value": 2
+        },
+        {
+          "mode": "update",
+          "key": "side_shift_shift_request_time_limit",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "pull_out_enable_back",
+          "type": "bool",
+          "access": "rw",
+          "value": true
+        },
+        {
+          "mode": "update",
+          "key": "pull_over_th_stopped_time",
+          "type": "double",
+          "access": "rw",
+          "value": 2
+        },
+        {
+          "mode": "update",
+          "key": "avoidance_threshold_speed_object_is_stopped",
+          "type": "double",
+          "access": "rw",
+          "value": 0.2
+        },
+        {
+          "mode": "update",
+          "key": "expected_rear_deceleration_for_abort",
+          "type": "double",
+          "access": "rw",
+          "value": -2.5
+        },
+        {
+          "mode": "update",
+          "key": "expected_front_deceleration_for_abort",
+          "type": "double",
+          "access": "rw",
+          "value": -2
+        },
+        {
+          "mode": "update",
+          "key": "pull_out_minimum_lateral_jerk",
+          "type": "double",
+          "access": "rw",
+          "value": 0.5
+        },
+        {
+          "mode": "update",
+          "key": "pull_over_occupancy_grid_collision_check_margin",
+          "type": "double",
+          "access": "rw",
+          "value": 0
+        },
+        {
+          "mode": "update",
+          "key": "lane_change_prediction_time_resolution",
+          "type": "double",
+          "access": "rw",
+          "value": 0.5
+        },
+        {
+          "mode": "update",
+          "key": "avoidance_drivable_area_right_bound_offset",
+          "type": "double",
+          "access": "rw",
+          "value": 0.5
+        },
+        {
+          "mode": "update",
+          "key": "pull_over_use_occupancy_grid_for_longitudinal_margin",
+          "type": "bool",
+          "access": "rw",
+          "value": false
+        },
+        {
+          "mode": "update",
+          "key": "drivable_area_margin",
+          "type": "double",
+          "access": "rw",
+          "value": 6
+        },
+        {
+          "mode": "update",
+          "key": "pull_over_hazard_on_threshold_distance",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "pull_out_drivable_area_left_bound_offset",
+          "type": "double",
+          "access": "rw",
+          "value": 0
+        },
+        {
+          "mode": "update",
+          "key": "avoidance_target_object_bicycle",
+          "type": "bool",
+          "access": "rw",
+          "value": false
+        },
+        {
+          "mode": "update",
+          "key": "drivable_lane_backward_length",
+          "type": "double",
+          "access": "rw",
+          "value": 5
+        },
+        {
+          "mode": "update",
+          "key": "pull_out_backward_path_update_duration",
+          "type": "double",
+          "access": "rw",
+          "value": 3
+        },
+        {
+          "mode": "update",
+          "key": "avoidance_min_prepare_distance",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "pull_out_deceleration_interval",
+          "type": "double",
+          "access": "rw",
+          "value": 15
+        },
+        {
+          "mode": "update",
+          "key": "avoidance_threshold_distance_object_is_on_center",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "pull_out_backward_search_resolution",
+          "type": "double",
+          "access": "rw",
+          "value": 2
+        },
+        {
+          "mode": "update",
+          "key": "pull_out_enable_shift_pull_out",
+          "type": "bool",
+          "access": "rw",
+          "value": true
+        },
+        {
+          "mode": "update",
+          "key": "lane_change_lane_changing_duration",
+          "type": "double",
+          "access": "rw",
+          "value": 8
+        },
+        {
+          "mode": "update",
+          "key": "pull_over_request_length",
+          "type": "double",
+          "access": "rw",
+          "value": 200
+        },
+        {
+          "mode": "update",
+          "key": "avoidance_detection_area_right_expand_dist",
+          "type": "double",
+          "access": "rw",
+          "value": 0
+        },
+        {
+          "mode": "update",
+          "key": "side_shift_time_to_start_shifting",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "avoidance_min_sharp_avoidance_speed",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "pull_over_use_object_recognition",
+          "type": "bool",
+          "access": "rw",
+          "value": true
+        },
+        {
+          "mode": "update",
+          "key": "pull_out_backward_velocity",
+          "type": "double",
+          "access": "rw",
+          "value": -1
+        },
+        {
+          "mode": "update",
+          "key": "avoidance_enable_avoidance_over_same_direction",
+          "type": "bool",
+          "access": "rw",
+          "value": false
+        },
+        {
+          "mode": "update",
+          "key": "avoidance_min_avoidance_speed_for_acc_prevention",
+          "type": "double",
+          "access": "rw",
+          "value": 3
+        },
+        {
+          "mode": "update",
+          "key": "pull_out_collision_check_margin",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "drivable_area_resolution",
+          "type": "double",
+          "access": "rw",
+          "value": 0.1
+        },
+        {
+          "mode": "update",
+          "key": "lane_change_drivable_area_left_bound_offset",
+          "type": "double",
+          "access": "rw",
+          "value": 0
+        },
+        {
+          "mode": "update",
+          "key": "lane_change_enable_abort_lane_change",
+          "type": "bool",
+          "access": "rw",
+          "value": true
+        },
+        {
+          "mode": "update",
+          "key": "pull_out_search_priority",
+          "type": "string",
+          "access": "rw",
+          "value": "efficient_path"
+        },
+        {
+          "mode": "update",
+          "key": "lane_change_lane_change_finish_judge_buffer",
+          "type": "double",
+          "access": "rw",
+          "value": 3
+        },
+        {
+          "mode": "update",
+          "key": "pull_out_th_stopped_velocity",
+          "type": "double",
+          "access": "rw",
+          "value": 0.01
+        },
+        {
+          "mode": "update",
+          "key": "backward_length_buffer_for_end_of_pull_over",
+          "type": "double",
+          "access": "rw",
+          "value": 5
+        },
+        {
+          "mode": "update",
+          "key": "pull_out_before_pull_out_straight_distance",
+          "type": "double",
+          "access": "rw",
+          "value": 0
+        },
+        {
+          "mode": "update",
+          "key": "pull_out_geometric_pull_out_velocity",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "lane_following_drivable_area_right_bound_offset",
+          "type": "double",
+          "access": "rw",
+          "value": 0.5
+        },
+        {
+          "mode": "update",
+          "key": "lane_change_abort_lane_change_velocity_thresh",
+          "type": "double",
+          "access": "rw",
+          "value": 0.5
+        },
+        {
+          "mode": "update",
+          "key": "pull_over_maximum_lateral_jerk",
+          "type": "double",
+          "access": "rw",
+          "value": 2
+        },
+        {
+          "mode": "update",
+          "key": "side_shift_min_shifting_speed",
+          "type": "double",
+          "access": "rw",
+          "value": 5.56
+        },
+        {
+          "mode": "update",
+          "key": "pull_out_maximum_lateral_jerk",
+          "type": "double",
+          "access": "rw",
+          "value": 2
+        },
+        {
+          "mode": "update",
+          "key": "expected_front_deceleration",
+          "type": "double",
+          "access": "rw",
+          "value": -1.0
+        },
+        {
+          "mode": "update",
+          "key": "pull_out_pull_out_sampling_num",
+          "type": "int",
+          "access": "rw",
+          "value": 4
+        },
+        {
+          "mode": "update",
+          "key": "lane_change_use_all_predicted_path",
+          "type": "bool",
+          "access": "rw",
+          "value": true
+        },
+        {
+          "mode": "update",
+          "key": "lane_change_abort_lane_change_angle_thresh",
+          "type": "double",
+          "access": "rw",
+          "value": 10
+        },
+        {
+          "mode": "update",
+          "key": "pull_over_search_priority",
+          "type": "string",
+          "access": "rw",
+          "value": "efficient_path"
+        },
+        {
+          "mode": "update",
+          "key": "avoidance_target_object_car",
+          "type": "bool",
+          "access": "rw",
+          "value": false
+        },
+        {
+          "mode": "update",
+          "key": "drivable_lane_forward_length",
+          "type": "double",
+          "access": "rw",
+          "value": 50
+        },
+        {
+          "mode": "update",
+          "key": "pull_over_use_occupancy_grid",
+          "type": "bool",
+          "access": "rw",
+          "value": true
+        },
+        {
+          "mode": "update",
+          "key": "lane_change_use_predicted_path_outside_lanelet",
+          "type": "bool",
+          "access": "rw",
+          "value": true
+        },
+        {
+          "mode": "update",
+          "key": "rear_vehicle_safety_time_margin",
+          "type": "double",
+          "access": "rw",
+          "value": 2
+        },
+        {
+          "mode": "update",
+          "key": "pull_over_enable_shift_parking",
+          "type": "bool",
+          "access": "rw",
+          "value": true
+        },
+        {
+          "mode": "update",
+          "key": "avoidance_max_right_shift_length",
+          "type": "double",
+          "access": "rw",
+          "value": 5
+        },
+        {
+          "mode": "update",
+          "key": "pull_over_th_stopped_velocity",
+          "type": "double",
+          "access": "rw",
+          "value": 0.01
+        },
+        {
+          "mode": "update",
+          "key": "pull_over_lateral_offset_interval",
+          "type": "double",
+          "access": "rw",
+          "value": 0.25
+        },
+        {
+          "mode": "update",
+          "key": "pull_out_shift_pull_out_velocity",
+          "type": "double",
+          "access": "rw",
+          "value": 2
+        },
+        {
+          "mode": "update",
+          "key": "pull_over_deceleration_interval",
+          "type": "double",
+          "access": "rw",
+          "value": 15
+        },
+        {
+          "mode": "update",
+          "key": "pull_over_use_all_predicted_path",
+          "type": "bool",
+          "access": "rw",
+          "value": false
+        },
+        {
+          "mode": "update",
+          "key": "pull_out_arc_path_interval",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "pull_over_enable_collision_check_at_prepare_phase",
+          "type": "bool",
+          "access": "rw",
+          "value": false
+        },
+        {
+          "mode": "update",
+          "key": "pull_over_maximum_deceleration",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "minimum_pull_over_length",
+          "type": "double",
+          "access": "rw",
+          "value": 16
+        },
+        {
+          "mode": "update",
+          "key": "pull_out_enable_geometric_pull_out",
+          "type": "bool",
+          "access": "rw",
+          "value": true
+        },
+        {
+          "mode": "update",
+          "key": "rear_vehicle_reaction_time",
+          "type": "double",
+          "access": "rw",
+          "value": 2
+        },
+        {
+          "mode": "update",
+          "key": "pull_out_max_back_distance",
+          "type": "double",
+          "access": "rw",
+          "value": 15
+        },
+        {
+          "mode": "update",
+          "key": "lane_following_drivable_area_left_bound_offset",
+          "type": "double",
+          "access": "rw",
+          "value": 0.5
+        },
+        {
+          "mode": "update",
+          "key": "avoidance_min_nominal_avoidance_speed",
+          "type": "double",
+          "access": "rw",
+          "value": 7
+        },
+        {
+          "mode": "update",
+          "key": "lane_change_publish_debug_marker",
+          "type": "bool",
+          "access": "rw",
+          "value": true
+        },
+        {
+          "mode": "update",
+          "key": "turn_signal_minimum_search_distance",
+          "type": "double",
+          "access": "rw",
+          "value": 10
+        },
+        {
+          "mode": "update",
+          "key": "pull_out_minimum_shift_pull_out_distance",
+          "type": "double",
+          "access": "rw",
+          "value": 20
+        },
+        {
+          "mode": "update",
+          "key": "side_shift_min_distance_to_start_shifting",
+          "type": "double",
+          "access": "rw",
+          "value": 5
+        },
+        {
+          "mode": "update",
+          "key": "avoidance_target_object_truck",
+          "type": "bool",
+          "access": "rw",
+          "value": true
+        },
+        {
+          "mode": "update",
+          "key": "avoidance_road_shoulder_safety_margin",
+          "type": "double",
+          "access": "rw",
+          "value": 0
+        },
+        {
+          "mode": "update",
+          "key": "pull_out_th_stopped_time",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "pull_over_after_pull_over_straight_distance",
+          "type": "double",
+          "access": "rw",
+          "value": 5
+        },
+        {
+          "mode": "update",
+          "key": "avoidance_target_object_trailer",
+          "type": "bool",
+          "access": "rw",
+          "value": false
+        },
+        {
+          "mode": "update",
+          "key": "avoidance_drivable_area_left_bound_offset",
+          "type": "double",
+          "access": "rw",
+          "value": 0.5
+        },
+        {
+          "mode": "update",
+          "key": "turn_signal_intersection_angle_threshold_deg",
+          "type": "double",
+          "access": "rw",
+          "value": 15
+        },
+        {
+          "mode": "update",
+          "key": "longitudinal_distance_min_threshold",
+          "type": "double",
+          "access": "rw",
+          "value": 3
+        },
+        {
+          "mode": "update",
+          "key": "avoidance_detection_area_left_expand_dist",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "avoidance_lateral_collision_safety_buffer",
+          "type": "double",
+          "access": "rw",
+          "value": 0.7
+        },
+        {
+          "mode": "update",
+          "key": "avoidance_prepare_time",
+          "type": "double",
+          "access": "rw",
+          "value": 2
+        },
+        {
+          "mode": "update",
+          "key": "pull_over_after_forward_parking_straight_distance",
+          "type": "double",
+          "access": "rw",
+          "value": 2
+        },
+        {
+          "mode": "update",
+          "key": "pull_over_enable_arc_backward_parking",
+          "type": "bool",
+          "access": "rw",
+          "value": true
+        },
+        {
+          "mode": "update",
+          "key": "pull_over_use_predicted_path_outside_lanelet",
+          "type": "bool",
+          "access": "rw",
+          "value": false
+        },
+        {
+          "mode": "update",
+          "key": "pull_over_forward_parking_velocity",
+          "type": "double",
+          "access": "rw",
+          "value": 1.38
+        },
+        {
+          "mode": "update",
+          "key": "pull_over_after_backward_parking_straight_distance",
+          "type": "double",
+          "access": "rw",
+          "value": 2
+        },
+        {
+          "mode": "update",
+          "key": "lane_change_lane_change_prepare_duration",
+          "type": "double",
+          "access": "rw",
+          "value": 4
+        },
+        {
+          "mode": "update",
+          "key": "pull_over_theta_size",
+          "type": "int",
+          "access": "rw",
+          "value": 360
+        },
+        {
+          "mode": "update",
+          "key": "turn_signal_search_time",
+          "type": "double",
+          "access": "rw",
+          "value": 3
+        },
+        {
+          "mode": "update",
+          "key": "side_shift_shifting_lateral_jerk",
+          "type": "double",
+          "access": "rw",
+          "value": 0.2
+        },
+        {
+          "mode": "update",
+          "key": "lane_change_abort_lane_change_distance_thresh",
+          "type": "double",
+          "access": "rw",
+          "value": 0.3
+        },
+        {
+          "mode": "update",
+          "key": "pull_over_margin_from_boundary",
+          "type": "double",
+          "access": "rw",
+          "value": 0.5
+        },
+        {
+          "mode": "update",
+          "key": "visualize_drivable_area_for_shared_linestrings_lanelet",
+          "type": "bool",
+          "access": "rw",
+          "value": true
+        },
+        {
+          "mode": "update",
+          "key": "pull_over_pull_over_max_steer_angle",
+          "type": "double",
+          "access": "rw",
+          "value": 0.35
+        },
+        {
+          "mode": "update",
+          "key": "pull_over_drivable_area_right_bound_offset",
+          "type": "double",
+          "access": "rw",
+          "value": 0
+        },
+        {
+          "mode": "update",
+          "key": "pull_over_pull_over_velocity",
+          "type": "double",
+          "access": "rw",
+          "value": 3
+        },
+        {
+          "mode": "update",
+          "key": "backward_length_buffer_for_end_of_pull_out",
+          "type": "double",
+          "access": "rw",
+          "value": 5
+        },
+        {
+          "mode": "update",
+          "key": "avoidance_object_check_backward_distance",
+          "type": "double",
+          "access": "rw",
+          "value": 2
+        },
+        {
+          "mode": "update",
+          "key": "pull_over_backward_parking_lane_departure_margin",
+          "type": "double",
+          "access": "rw",
+          "value": 0
+        },
+        {
+          "mode": "update",
+          "key": "pull_over_hysteresis_buffer_distance",
+          "type": "double",
+          "access": "rw",
+          "value": 2
+        },
+        {
+          "mode": "update",
+          "key": "drivable_lane_margin",
+          "type": "double",
+          "access": "rw",
+          "value": 3
+        },
+        {
+          "mode": "update",
+          "key": "pull_over_pull_over_prepare_duration",
+          "type": "double",
+          "access": "rw",
+          "value": 4
+        },
+        {
+          "mode": "update",
+          "key": "avoidance_nominal_lateral_jerk",
+          "type": "double",
+          "access": "rw",
+          "value": 0.2
+        },
+        {
+          "mode": "update",
+          "key": "backward_path_length",
+          "type": "double",
+          "access": "rw",
+          "value": 5
+        },
+        {
+          "mode": "update",
+          "key": "avoidance_max_lateral_jerk",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "avoidance_print_debug_info",
+          "type": "bool",
+          "access": "rw",
+          "value": false
+        },
+        {
+          "mode": "update",
+          "key": "lane_change_enable_collision_check_at_prepare_phase",
+          "type": "bool",
+          "access": "rw",
+          "value": false
+        },
+        {
+          "mode": "update",
+          "key": "pull_over_longitudinal_margin",
+          "type": "double",
+          "access": "rw",
+          "value": 3
+        },
+        {
+          "mode": "update",
+          "key": "ego_nearest_dist_threshold",
+          "type": "double",
+          "access": "rw",
+          "value": 3
+        },
+        {
+          "mode": "update",
+          "key": "ego_nearest_yaw_threshold",
+          "type": "double",
+          "access": "rw",
+          "value": 1.046
+        },
+        {
+          "mode": "update",
+          "key": "avoidance_threshold_time_object_is_moving",
+          "type": "double",
+          "access": "rw",
+          "value": 1.0
+        },
+        {
+          "mode": "update",
+          "key": "avoidance_object_envelope_buffer",
+          "type": "double",
+          "access": "rw",
+          "value": 0.1
+        },
+        {
+          "mode": "update",
+          "key": "pull_over_dmaximum_deceleration",
+          "type": "double",
+          "access": "rw",
+          "value": 1.0
+        },
+        {
+          "mode": "update",
+          "key": "pull_over_prediction_time_resolution",
+          "type": "double",
+          "access": "rw",
+          "value": 1.0
+        },
+        {
+          "mode": "update",
+          "key": "deviation_recovery_finish_judge_buffer",
+          "type": "double",
+          "access": "rw",
+          "value": 0.3
+        },
+        {
+          "mode": "update",
+          "key": "deviation_recovery_deviation_threshold",
+          "type": "double",
+          "access": "rw",
+          "value": 0.2
+        },
+        {
+          "mode": "update",
+          "key": "deviation_recovery_drivable_area_left_bound_offset",
+          "type": "double",
+          "access": "rw",
+          "value": 0.0
+        },
+        {
+          "mode": "update",
+          "key": "deviation_recovery_drivable_area_right_bound_offset",
+          "type": "double",
+          "access": "rw",
+          "value": 0.0
+        }
+      ]
+    }
+  ]
+}

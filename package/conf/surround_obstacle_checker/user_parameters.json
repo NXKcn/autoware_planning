@@ -1,0 +1,52 @@
+{
+  "version": "0.4.0",
+  "dataspaces": [
+    {
+      "space_name": "planning__surround_obstacle_checker",
+      "data": [
+        {
+          "mode": "update",
+          "key": "use_pointcloud",
+          "type": "bool",
+          "access": "rw",
+          "value": false
+        },
+        {
+          "mode": "update",
+          "key": "state_clear_time",
+          "type": "double",
+          "access": "rw",
+          "value": 2
+        },
+        {
+          "mode": "update",
+          "key": "use_dynamic_object",
+          "type": "bool",
+          "access": "rw",
+          "value": true
+        },
+        {
+          "mode": "update",
+          "key": "surround_check_distance",
+          "type": "double",
+          "access": "rw",
+          "value": 0.5
+        },
+        {
+          "mode": "update",
+          "key": "publish_debug_footprints",
+          "type": "bool",
+          "access": "rw",
+          "value": true
+        },
+        {
+          "mode": "update",
+          "key": "surround_check_recover_distance",
+          "type": "double",
+          "access": "rw",
+          "value": 0.8
+        }
+      ]
+    }
+  ]
+}

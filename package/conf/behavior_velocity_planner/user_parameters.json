@@ -1,0 +1,1102 @@
+{
+  "version": "0.4.0",
+  "dataspaces": [
+    {
+      "space_name": "planning__behavior_velocity_planner",
+      "data": [
+        {
+          "mode": "update",
+          "key": "run_out_approaching_margin",
+          "type": "double",
+          "access": "rw",
+          "value": 0
+        },
+        {
+          "mode": "update",
+          "key": "blind_spot_stop_line_margin",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "no_stopping_area_stuck_vehicle_vel_thr",
+          "type": "double",
+          "access": "rw",
+          "value": 0.833
+        },
+        {
+          "mode": "update",
+          "key": "intersection_keep_detection_line_margin",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "detection_area_use_pass_judge_line",
+          "type": "bool",
+          "access": "rw",
+          "value": false
+        },
+        {
+          "mode": "update",
+          "key": "run_out_stop_margin",
+          "type": "double",
+          "access": "rw",
+          "value": 2.5
+        },
+        {
+          "mode": "update",
+          "key": "detection_area_use_dead_line",
+          "type": "bool",
+          "access": "rw",
+          "value": false
+        },
+        {
+          "mode": "update",
+          "key": "occlusion_spot_detection_area_min_occlusion_spot_size",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "blind_spot_backward_length",
+          "type": "double",
+          "access": "rw",
+          "value": 15
+        },
+        {
+          "mode": "update",
+          "key": "occlusion_spot_pass_judge",
+          "type": "string",
+          "access": "rw",
+          "value": "smooth_velocity"
+        },
+        {
+          "mode": "update",
+          "key": "crosswalk_stop_position_threshold",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "launch_traffic_light",
+          "type": "bool",
+          "access": "rw",
+          "value": false
+        },
+        {
+          "mode": "update",
+          "key": "occlusion_spot_detection_area_max_lateral_distance",
+          "type": "double",
+          "access": "rw",
+          "value": 6
+        },
+        {
+          "mode": "update",
+          "key": "crosswalk_stop_margin",
+          "type": "double",
+          "access": "rw",
+          "value": 2
+        },
+        {
+          "mode": "update",
+          "key": "crosswalk_stop_object_velocity_threshold",
+          "type": "double",
+          "access": "rw",
+          "value": 0.28
+        },
+        {
+          "mode": "update",
+          "key": "forward_path_length",
+          "type": "double",
+          "access": "rw",
+          "value": 300
+        },
+        {
+          "mode": "update",
+          "key": "occlusion_spot_motion_max_slow_down_accel",
+          "type": "double",
+          "access": "rw",
+          "value": -1.8
+        },
+        {
+          "mode": "update",
+          "key": "occlusion_spot_detection_area_slice_length",
+          "type": "double",
+          "access": "rw",
+          "value": 10
+        },
+        {
+          "mode": "update",
+          "key": "traffic_light_external_tl_state_timeout",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "crosswalk_stop_line_distance",
+          "type": "double",
+          "access": "rw",
+          "value": 3.5
+        },
+        {
+          "mode": "update",
+          "key": "crosswalk_tl_state_timeout",
+          "type": "double",
+          "access": "rw",
+          "value": 3
+        },
+        {
+          "mode": "update",
+          "key": "run_out_detection_distance",
+          "type": "double",
+          "access": "rw",
+          "value": 45
+        },
+        {
+          "mode": "update",
+          "key": "run_out_slow_down_limit_max_jerk",
+          "type": "double",
+          "access": "rw",
+          "value": -0.7
+        },
+        {
+          "mode": "update",
+          "key": "run_out_slow_down_limit_max_acc",
+          "type": "double",
+          "access": "rw",
+          "value": -2
+        },
+        {
+          "mode": "update",
+          "key": "traffic_light_tl_state_timeout",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "intersection_stop_line_margin",
+          "type": "double",
+          "access": "rw",
+          "value": 3
+        },
+        {
+          "mode": "update",
+          "key": "occlusion_spot_use_partition_lanelet",
+          "type": "bool",
+          "access": "rw",
+          "value": true
+        },
+        {
+          "mode": "update",
+          "key": "run_out_dynamic_obstacle_max_prediction_time",
+          "type": "double",
+          "access": "rw",
+          "value": 10
+        },
+        {
+          "mode": "update",
+          "key": "run_out_dynamic_obstacle_height",
+          "type": "double",
+          "access": "rw",
+          "value": 2
+        },
+        {
+          "mode": "update",
+          "key": "crosswalk_crosswalk_attention_range",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "no_stopping_area_detection_area_length",
+          "type": "double",
+          "access": "rw",
+          "value": 200
+        },
+        {
+          "mode": "update",
+          "key": "intersection_collision_end_margin_time",
+          "type": "double",
+          "access": "rw",
+          "value": 2
+        },
+        {
+          "mode": "update",
+          "key": "run_out_slow_down_limit_enable",
+          "type": "bool",
+          "access": "rw",
+          "value": true
+        },
+        {
+          "mode": "update",
+          "key": "is_publish_debug_path",
+          "type": "bool",
+          "access": "rw",
+          "value": false
+        },
+        {
+          "mode": "update",
+          "key": "crosswalk_target_object_motorcycle",
+          "type": "bool",
+          "access": "rw",
+          "value": true
+        },
+        {
+          "mode": "update",
+          "key": "launch_run_out",
+          "type": "bool",
+          "access": "rw",
+          "value": false
+        },
+        {
+          "mode": "update",
+          "key": "run_out_deceleration_jerk",
+          "type": "double",
+          "access": "rw",
+          "value": -0.3
+        },
+        {
+          "mode": "update",
+          "key": "intersection_use_stuck_stopline",
+          "type": "bool",
+          "access": "rw",
+          "value": false
+        },
+        {
+          "mode": "update",
+          "key": "max_jerk",
+          "type": "double",
+          "access": "rw",
+          "value": -5
+        },
+        {
+          "mode": "update",
+          "key": "occlusion_spot_motion_max_slow_down_jerk",
+          "type": "double",
+          "access": "rw",
+          "value": -0.5
+        },
+        {
+          "mode": "update",
+          "key": "intersection_intersection_velocity",
+          "type": "double",
+          "access": "rw",
+          "value": 2.778
+        },
+        {
+          "mode": "update",
+          "key": "stop_line_stop_check_dist",
+          "type": "double",
+          "access": "rw",
+          "value": 2
+        },
+        {
+          "mode": "update",
+          "key": "occlusion_spot_debug_is_show_occlusion",
+          "type": "bool",
+          "access": "rw",
+          "value": false
+        },
+        {
+          "mode": "update",
+          "key": "detection_area_dead_line_margin",
+          "type": "double",
+          "access": "rw",
+          "value": 5
+        },
+        {
+          "mode": "update",
+          "key": "intersection_collision_start_margin_time",
+          "type": "double",
+          "access": "rw",
+          "value": 5
+        },
+        {
+          "mode": "update",
+          "key": "run_out_detection_method",
+          "type": "string",
+          "access": "rw",
+          "value": "Object"
+        },
+        {
+          "mode": "update",
+          "key": "virtual_traffic_light_dead_line_margin",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "intersection_keep_detection_vel_thr",
+          "type": "double",
+          "access": "rw",
+          "value": 0.833
+        },
+        {
+          "mode": "update",
+          "key": "run_out_dynamic_obstacle_max_vel_kmph",
+          "type": "double",
+          "access": "rw",
+          "value": 5
+        },
+        {
+          "mode": "update",
+          "key": "intersection_detection_area_angle_threshold",
+          "type": "double",
+          "access": "rw",
+          "value": 0.785
+        },
+        {
+          "mode": "update",
+          "key": "system_delay",
+          "type": "double",
+          "access": "rw",
+          "value": 0.5
+        },
+        {
+          "mode": "update",
+          "key": "crosswalk_stuck_vehicle_attention_range",
+          "type": "double",
+          "access": "rw",
+          "value": 10
+        },
+        {
+          "mode": "update",
+          "key": "launch_stop_line",
+          "type": "bool",
+          "access": "rw",
+          "value": false
+        },
+        {
+          "mode": "update",
+          "key": "intersection_min_predicted_path_confidence",
+          "type": "double",
+          "access": "rw",
+          "value": 0.05
+        },
+        {
+          "mode": "update",
+          "key": "intersection_stuck_vehicle_ignore_dist",
+          "type": "double",
+          "access": "rw",
+          "value": 7
+        },
+        {
+          "mode": "update",
+          "key": "run_out_dynamic_obstacle_min_vel_kmph",
+          "type": "double",
+          "access": "rw",
+          "value": 0
+        },
+        {
+          "mode": "update",
+          "key": "crosswalk_min_slow_down_velocity",
+          "type": "double",
+          "access": "rw",
+          "value": 2.78
+        },
+        {
+          "mode": "update",
+          "key": "virtual_traffic_light_near_line_distance",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "occlusion_spot_motion_non_effective_acceleration",
+          "type": "double",
+          "access": "rw",
+          "value": -1
+        },
+        {
+          "mode": "update",
+          "key": "occlusion_spot_pedestrian_vel",
+          "type": "double",
+          "access": "rw",
+          "value": 1.5
+        },
+        {
+          "mode": "update",
+          "key": "occlusion_spot_debug_is_show_cv_window",
+          "type": "bool",
+          "access": "rw",
+          "value": false
+        },
+        {
+          "mode": "update",
+          "key": "virtual_traffic_light_check_timeout_after_stop_line",
+          "type": "bool",
+          "access": "rw",
+          "value": true
+        },
+        {
+          "mode": "update",
+          "key": "occlusion_spot_detection_area_min_longitudinal_offset",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "intersection_assumed_front_car_decel",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "run_out_dynamic_obstacle_time_step",
+          "type": "double",
+          "access": "rw",
+          "value": 0.5
+        },
+        {
+          "mode": "update",
+          "key": "backward_path_length",
+          "type": "double",
+          "access": "rw",
+          "value": 5
+        },
+        {
+          "mode": "update",
+          "key": "virtual_traffic_light_max_delay_sec",
+          "type": "double",
+          "access": "rw",
+          "value": 5
+        },
+        {
+          "mode": "update",
+          "key": "occlusion_spot_pedestrian_radius",
+          "type": "double",
+          "access": "rw",
+          "value": 0.3
+        },
+        {
+          "mode": "update",
+          "key": "intersection_detection_area_length",
+          "type": "double",
+          "access": "rw",
+          "value": 200
+        },
+        {
+          "mode": "update",
+          "key": "crosswalk_stuck_vehicle_velocity",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "crosswalk_max_yield_timeout",
+          "type": "double",
+          "access": "rw",
+          "value": 3
+        },
+        {
+          "mode": "update",
+          "key": "detection_area_stop_margin",
+          "type": "double",
+          "access": "rw",
+          "value": 0
+        },
+        {
+          "mode": "update",
+          "key": "no_stopping_area_stuck_vehicle_front_margin",
+          "type": "double",
+          "access": "rw",
+          "value": 6
+        },
+        {
+          "mode": "update",
+          "key": "launch_occlusion_spot",
+          "type": "bool",
+          "access": "rw",
+          "value": false
+        },
+        {
+          "mode": "update",
+          "key": "crosswalk_ego_yield_query_stop_duration",
+          "type": "double",
+          "access": "rw",
+          "value": 0.1
+        },
+        {
+          "mode": "update",
+          "key": "crosswalk_target_object_unknown",
+          "type": "bool",
+          "access": "rw",
+          "value": true
+        },
+        {
+          "mode": "update",
+          "key": "occlusion_spot_threshold_lateral_distance",
+          "type": "double",
+          "access": "rw",
+          "value": 1.5
+        },
+        {
+          "mode": "update",
+          "key": "intersection_detection_area_left_margin",
+          "type": "double",
+          "access": "rw",
+          "value": 0.5
+        },
+        {
+          "mode": "update",
+          "key": "launch_detection_area",
+          "type": "bool",
+          "access": "rw",
+          "value": false
+        },
+        {
+          "mode": "update",
+          "key": "occlusion_spot_use_moving_object_ray_cast",
+          "type": "bool",
+          "access": "rw",
+          "value": true
+        },
+        {
+          "mode": "update",
+          "key": "crosswalk_ego_pass_first_margin",
+          "type": "double",
+          "access": "rw",
+          "value": 6
+        },
+        {
+          "mode": "update",
+          "key": "intersection_intersection_max_accel",
+          "type": "double",
+          "access": "rw",
+          "value": 0.5
+        },
+        {
+          "mode": "update",
+          "key": "blind_spot_max_future_movement_time",
+          "type": "double",
+          "access": "rw",
+          "value": 10
+        },
+        {
+          "mode": "update",
+          "key": "crosswalk_ego_pass_later_margin",
+          "type": "double",
+          "access": "rw",
+          "value": 10
+        },
+        {
+          "mode": "update",
+          "key": "crosswalk_min_object_velocity",
+          "type": "double",
+          "access": "rw",
+          "value": 1.39
+        },
+        {
+          "mode": "update",
+          "key": "intersection_detection_area_right_margin",
+          "type": "double",
+          "access": "rw",
+          "value": 0.5
+        },
+        {
+          "mode": "update",
+          "key": "run_out_min_vel_ego_kmph",
+          "type": "double",
+          "access": "rw",
+          "value": 3.6
+        },
+        {
+          "mode": "update",
+          "key": "launch_virtual_traffic_light",
+          "type": "bool",
+          "access": "rw",
+          "value": true
+        },
+        {
+          "mode": "update",
+          "key": "occlusion_spot_threshold_detection_area_length",
+          "type": "double",
+          "access": "rw",
+          "value": 100
+        },
+        {
+          "mode": "update",
+          "key": "run_out_detection_area_margin_ahead",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "walkway_stop_line_distance",
+          "type": "double",
+          "access": "rw",
+          "value": 3.5
+        },
+        {
+          "mode": "update",
+          "key": "run_out_specify_decel_jerk",
+          "type": "bool",
+          "access": "rw",
+          "value": false
+        },
+        {
+          "mode": "update",
+          "key": "no_stopping_area_dead_line_margin",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "run_out_detection_area_margin_behind",
+          "type": "double",
+          "access": "rw",
+          "value": 0.5
+        },
+        {
+          "mode": "update",
+          "key": "merge_from_private_road_stop_duration_sec",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "max_accel",
+          "type": "double",
+          "access": "rw",
+          "value": -3.0
+        },
+        {
+          "mode": "update",
+          "key": "crosswalk_show_processing_time",
+          "type": "bool",
+          "access": "rw",
+          "value": false
+        },
+        {
+          "mode": "update",
+          "key": "crosswalk_max_slow_down_accel",
+          "type": "double",
+          "access": "rw",
+          "value": -2.5
+        },
+        {
+          "mode": "update",
+          "key": "stop_line_stop_duration_sec",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "crosswalk_stop_line_margin",
+          "type": "double",
+          "access": "rw",
+          "value": 10
+        },
+        {
+          "mode": "update",
+          "key": "run_out_state_stop_time_thresh",
+          "type": "double",
+          "access": "rw",
+          "value": 3
+        },
+        {
+          "mode": "update",
+          "key": "run_out_passing_margin",
+          "type": "double",
+          "access": "rw",
+          "value": 1.1
+        },
+        {
+          "mode": "update",
+          "key": "no_stopping_area_stop_line_margin",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "run_out_state_keep_approach_duration",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "run_out_state_stop_thresh",
+          "type": "double",
+          "access": "rw",
+          "value": 0.01
+        },
+        {
+          "mode": "update",
+          "key": "launch_intersection",
+          "type": "bool",
+          "access": "rw",
+          "value": false
+        },
+        {
+          "mode": "update",
+          "key": "run_out_approaching_enable",
+          "type": "bool",
+          "access": "rw",
+          "value": false
+        },
+        {
+          "mode": "update",
+          "key": "launch_crosswalk",
+          "type": "bool",
+          "access": "rw",
+          "value": false
+        },
+        {
+          "mode": "update",
+          "key": "intersection_state_transit_margin_time",
+          "type": "double",
+          "access": "rw",
+          "value": 0.5
+        },
+        {
+          "mode": "update",
+          "key": "run_out_dynamic_obstacle_points_interval",
+          "type": "double",
+          "access": "rw",
+          "value": 0.1
+        },
+        {
+          "mode": "update",
+          "key": "blind_spot_use_pass_judge_line",
+          "type": "bool",
+          "access": "rw",
+          "value": true
+        },
+        {
+          "mode": "update",
+          "key": "occlusion_spot_grid_free_space_max",
+          "type": "int",
+          "access": "rw",
+          "value": 43
+        },
+        {
+          "mode": "update",
+          "key": "blind_spot_ignore_width_from_center_line",
+          "type": "double",
+          "access": "rw",
+          "value": 0.7
+        },
+        {
+          "mode": "update",
+          "key": "stop_line_stop_margin",
+          "type": "double",
+          "access": "rw",
+          "value": 0
+        },
+        {
+          "mode": "update",
+          "key": "launch_no_stopping_area",
+          "type": "bool",
+          "access": "rw",
+          "value": true
+        },
+        {
+          "mode": "update",
+          "key": "intersection_stuck_vehicle_vel_thr",
+          "type": "double",
+          "access": "rw",
+          "value": 0.833
+        },
+        {
+          "mode": "update",
+          "key": "traffic_light_stop_margin",
+          "type": "double",
+          "access": "rw",
+          "value": 0
+        },
+        {
+          "mode": "update",
+          "key": "traffic_light_enable_pass_judge",
+          "type": "bool",
+          "access": "rw",
+          "value": true
+        },
+        {
+          "mode": "update",
+          "key": "run_out_dynamic_obstacle_diameter",
+          "type": "double",
+          "access": "rw",
+          "value": 0.1
+        },
+        {
+          "mode": "update",
+          "key": "occlusion_spot_motion_non_effective_jerk",
+          "type": "double",
+          "access": "rw",
+          "value": -0.3
+        },
+        {
+          "mode": "update",
+          "key": "occlusion_spot_threshold_stuck_vehicle_vel",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "intersection_detection_area_margin",
+          "type": "double",
+          "access": "rw",
+          "value": 0.5
+        },
+        {
+          "mode": "update",
+          "key": "crosswalk_target_object_pedestrian",
+          "type": "bool",
+          "access": "rw",
+          "value": true
+        },
+        {
+          "mode": "update",
+          "key": "occlusion_spot_grid_occupied_min",
+          "type": "int",
+          "access": "rw",
+          "value": 58
+        },
+        {
+          "mode": "update",
+          "key": "run_out_use_partition_lanelet",
+          "type": "bool",
+          "access": "rw",
+          "value": true
+        },
+        {
+          "mode": "update",
+          "key": "walkway_stop_duration_sec",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "launch_blind_spot",
+          "type": "bool",
+          "access": "rw",
+          "value": false
+        },
+        {
+          "mode": "update",
+          "key": "traffic_light_yellow_lamp_period",
+          "type": "double",
+          "access": "rw",
+          "value": 2.75
+        },
+        {
+          "mode": "update",
+          "key": "intersection_stuck_vehicle_detect_dist",
+          "type": "double",
+          "access": "rw",
+          "value": 3
+        },
+        {
+          "mode": "update",
+          "key": "occlusion_spot_debug_is_show_processing_time",
+          "type": "bool",
+          "access": "rw",
+          "value": false
+        },
+        {
+          "mode": "update",
+          "key": "no_stopping_area_stop_margin",
+          "type": "double",
+          "access": "rw",
+          "value": 0
+        },
+        {
+          "mode": "update",
+          "key": "occlusion_spot_motion_safe_margin",
+          "type": "double",
+          "access": "rw",
+          "value": 2
+        },
+        {
+          "mode": "update",
+          "key": "crosswalk_max_lateral_offset",
+          "type": "double",
+          "access": "rw",
+          "value": 2
+        },
+        {
+          "mode": "update",
+          "key": "occlusion_spot_use_object_info",
+          "type": "bool",
+          "access": "rw",
+          "value": true
+        },
+        {
+          "mode": "update",
+          "key": "occlusion_spot_detection_method",
+          "type": "string",
+          "access": "rw",
+          "value": "occupancy_grid"
+        },
+        {
+          "mode": "update",
+          "key": "occlusion_spot_motion_safety_ratio",
+          "type": "double",
+          "access": "rw",
+          "value": 0.8
+        },
+        {
+          "mode": "update",
+          "key": "crosswalk_max_slow_down_jerk",
+          "type": "double",
+          "access": "rw",
+          "value": -1.5
+        },
+        {
+          "mode": "update",
+          "key": "run_out_approaching_limit_vel_kmph",
+          "type": "double",
+          "access": "rw",
+          "value": 3
+        },
+        {
+          "mode": "update",
+          "key": "crosswalk_target_object_bicycle",
+          "type": "bool",
+          "access": "rw",
+          "value": true
+        },
+        {
+          "mode": "update",
+          "key": "crosswalk_no_relax_velocity",
+          "type": "double",
+          "access": "rw",
+          "value": 2.78
+        },
+        {
+          "mode": "update",
+          "key": "run_out_state_disable_approach_dist",
+          "type": "double",
+          "access": "rw",
+          "value": 3
+        },
+        {
+          "mode": "update",
+          "key": "intersection_enable_front_car_decel_prediction",
+          "type": "bool",
+          "access": "rw",
+          "value": false
+        },
+        {
+          "mode": "update",
+          "key": "run_out_detection_span",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "detection_area_state_clear_time",
+          "type": "double",
+          "access": "rw",
+          "value": 2
+        },
+        {
+          "mode": "update",
+          "key": "occlusion_spot_motion_min_allowed_velocity",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "no_stopping_area_state_clear_time",
+          "type": "double",
+          "access": "rw",
+          "value": 2
+        },
+        {
+          "mode": "update",
+          "key": "virtual_traffic_light_max_yaw_deviation_deg",
+          "type": "double",
+          "access": "rw",
+          "value": 90
+        },
+        {
+          "mode": "update",
+          "key": "delay_response_time",
+          "type": "double",
+          "access": "rw",
+          "value": 0.5
+        },
+        {
+          "mode": "update",
+          "key": "speed_calculation_min_height",
+          "type": "double",
+          "access": "rw",
+          "value": 0.05
+        },
+        {
+          "mode": "update",
+          "key": "speed_bump_print_debug_info",
+          "type": "bool",
+          "access": "rw",
+          "value": false
+        },
+        {
+          "mode": "update",
+          "key": "speed_calculation_max_speed",
+          "type": "double",
+          "access": "rw",
+          "value": 2.78
+        },
+        {
+          "mode": "update",
+          "key": "speed_calculation_max_height",
+          "type": "double",
+          "access": "rw",
+          "value": 0.3
+        },
+        {
+          "mode": "update",
+          "key": "speed_bump_slow_end_margin",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "speed_bump_slow_start_margin",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "speed_calculation_min_speed",
+          "type": "double",
+          "access": "rw",
+          "value": 1.39
+        },
+        {
+          "mode": "update",
+          "key": "launch_speed_bump",
+          "type": "bool",
+          "access": "ro",
+          "value": true
+        }
+      ]
+    }
+  ]
+}

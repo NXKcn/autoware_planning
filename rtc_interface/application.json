@@ -1,0 +1,10 @@
+{
+    "name": "rtc_interface",
+    "version": "1.0.0",
+    "description": "",
+    "dependency_paths": [],
+    "dependencies": [
+        "acos_rt",
+        "orocos-kdl"
+    ]
+}

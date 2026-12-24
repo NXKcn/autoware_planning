@@ -1,0 +1,549 @@
+{
+  "version": "0.4.0",
+  "dataspaces": [
+    {
+      "space_name": "planning__motion_velocity_smoother",
+      "data": [
+        {
+          "mode": "update",
+          "key": "curvature_threshold",
+          "type": "double",
+          "access": "rw",
+          "value": 0.02
+        },
+        {
+          "mode": "update",
+          "key": "max_trajectory_length",
+          "type": "double",
+          "access": "rw",
+          "value": 200
+        },
+        {
+          "mode": "update",
+          "key": "post_sparse_resample_dt",
+          "type": "double",
+          "access": "rw",
+          "value": 0.1
+        },
+        {
+          "mode": "update",
+          "key": "backward_start_jerk",
+          "type": "double",
+          "access": "rw",
+          "value": -0.1
+        },
+        {
+          "mode": "update",
+          "key": "dense_min_interval_distance",
+          "type": "double",
+          "access": "rw",
+          "value": 0.1
+        },
+        {
+          "mode": "update",
+          "key": "min_trajectory_length",
+          "type": "double",
+          "access": "rw",
+          "value": 150
+        },
+        {
+          "mode": "update",
+          "key": "latacc_enable_constant_velocity_while_turning",
+          "type": "bool",
+          "access": "rw",
+          "value": false
+        },
+        {
+          "mode": "update",
+          "key": "delta_yaw_threshold",
+          "type": "double",
+          "access": "rw",
+          "value": 1.0472
+        },
+        {
+          "mode": "update",
+          "key": "max_steering_angle_rate",
+          "type": "double",
+          "access": "rw",
+          "value": 70
+        },
+        {
+          "mode": "update",
+          "key": "post_dense_resample_dt",
+          "type": "double",
+          "access": "rw",
+          "value": 0.1
+        },
+        {
+          "mode": "update",
+          "key": "extract_ahead_dist",
+          "type": "double",
+          "access": "rw",
+          "value": 200
+        },
+        {
+          "mode": "update",
+          "key": "dense_resample_dt",
+          "type": "double",
+          "access": "rw",
+          "value": 0.2
+        },
+        {
+          "mode": "update",
+          "key": "JerkFiltered_over_a_weight",
+          "type": "double",
+          "access": "rw",
+          "value": 500
+        },
+        {
+          "mode": "update",
+          "key": "JerkFiltered_over_j_weight",
+          "type": "double",
+          "access": "rw",
+          "value": 200
+        },
+        {
+          "mode": "update",
+          "key": "forward_kp",
+          "type": "double",
+          "access": "rw",
+          "value": 0.3
+        },
+        {
+          "mode": "update",
+          "key": "curvature_calculation_distance",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "latacc_constant_velocity_dist_threshold",
+          "type": "double",
+          "access": "rw",
+          "value": 2
+        },
+        {
+          "mode": "update",
+          "key": "forward_max_jerk",
+          "type": "double",
+          "access": "rw",
+          "value": 0.3
+        },
+        {
+          "mode": "update",
+          "key": "stop_dist_to_prohibit_engage",
+          "type": "double",
+          "access": "rw",
+          "value": 0.5
+        },
+        {
+          "mode": "update",
+          "key": "post_min_trajectory_length",
+          "type": "double",
+          "access": "rw",
+          "value": 30
+        },
+        {
+          "mode": "update",
+          "key": "limit_min_acc",
+          "type": "double",
+          "access": "rw",
+          "value": -2.5
+        },
+        {
+          "mode": "update",
+          "key": "normal_min_acc",
+          "type": "double",
+          "access": "rw",
+          "value": -0.5
+        },
+        {
+          "mode": "update",
+          "key": "limit_max_jerk",
+          "type": "double",
+          "access": "rw",
+          "value": 1.5
+        },
+        {
+          "mode": "update",
+          "key": "JerkFiltered_jerk_weight",
+          "type": "double",
+          "access": "rw",
+          "value": 0.1
+        },
+        {
+          "mode": "update",
+          "key": "max_lateral_accel",
+          "type": "double",
+          "access": "rw",
+          "value": 0.5
+        },
+        {
+          "mode": "update",
+          "key": "min_curve_velocity",
+          "type": "double",
+          "access": "rw",
+          "value": 0.5
+        },
+        {
+          "mode": "update",
+          "key": "stopping_distance",
+          "type": "double",
+          "access": "rw",
+          "value": 0
+        },
+        {
+          "mode": "update",
+          "key": "resample_delta_yaw_threshold",
+          "type": "double",
+          "access": "rw",
+          "value": 0.785
+        },
+        {
+          "mode": "update",
+          "key": "backward_span_jerk",
+          "type": "double",
+          "access": "rw",
+          "value": -0.01
+        },
+        {
+          "mode": "update",
+          "key": "max_velocity",
+          "type": "double",
+          "access": "rw",
+          "value": 9
+        },
+        {
+          "mode": "update",
+          "key": "decel_distance_before_curve",
+          "type": "double",
+          "access": "rw",
+          "value": 3.5
+        },
+        {
+          "mode": "update",
+          "key": "forward_min_acc",
+          "type": "double",
+          "access": "rw",
+          "value": -1
+        },
+        {
+          "mode": "update",
+          "key": "post_sparse_min_interval_distance",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "resample_num_resample",
+          "type": "int",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "min_decel_for_lateral_acc_lim_filter",
+          "type": "double",
+          "access": "rw",
+          "value": -2.5
+        },
+        {
+          "mode": "update",
+          "key": "forward_max_acc",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "post_dense_min_interval_distance",
+          "type": "double",
+          "access": "rw",
+          "value": 0.1
+        },
+        {
+          "mode": "update",
+          "key": "resample_ds",
+          "type": "double",
+          "access": "rw",
+          "value": 0.1
+        },
+        {
+          "mode": "update",
+          "key": "sparse_min_interval_distance",
+          "type": "double",
+          "access": "rw",
+          "value": 4
+        },
+        {
+          "mode": "update",
+          "key": "normal_max_jerk",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "extract_behind_dist",
+          "type": "double",
+          "access": "rw",
+          "value": 0
+        },
+        {
+          "mode": "update",
+          "key": "stop_decel",
+          "type": "double",
+          "access": "rw",
+          "value": 0
+        },
+        {
+          "mode": "update",
+          "key": "stopping_velocity",
+          "type": "double",
+          "access": "rw",
+          "value": 2.778
+        },
+        {
+          "mode": "update",
+          "key": "backward_min_acc_mild_stop",
+          "type": "double",
+          "access": "rw",
+          "value": -1
+        },
+        {
+          "mode": "update",
+          "key": "jerk_filter_ds",
+          "type": "double",
+          "access": "rw",
+          "value": 0.1
+        },
+        {
+          "mode": "update",
+          "key": "backward_min_acc",
+          "type": "double",
+          "access": "rw",
+          "value": -2.5
+        },
+        {
+          "mode": "update",
+          "key": "engage_exit_ratio",
+          "type": "double",
+          "access": "rw",
+          "value": 0.5
+        },
+        {
+          "mode": "update",
+          "key": "JerkFiltered_over_v_weight",
+          "type": "double",
+          "access": "rw",
+          "value": 10000
+        },
+        {
+          "mode": "update",
+          "key": "resample_ds_resample",
+          "type": "double",
+          "access": "rw",
+          "value": 0.1
+        },
+        {
+          "mode": "update",
+          "key": "post_resample_time",
+          "type": "double",
+          "access": "rw",
+          "value": 10
+        },
+        {
+          "mode": "update",
+          "key": "decel_distance_after_curve",
+          "type": "double",
+          "access": "rw",
+          "value": 2
+        },
+        {
+          "mode": "update",
+          "key": "Linf_pseudo_jerk_weight",
+          "type": "double",
+          "access": "rw",
+          "value": 200
+        },
+        {
+          "mode": "update",
+          "key": "normal_max_acc",
+          "type": "double",
+          "access": "rw",
+          "value": 0.5
+        },
+        {
+          "mode": "update",
+          "key": "limit_max_acc",
+          "type": "double",
+          "access": "rw",
+          "value": 1
+        },
+        {
+          "mode": "update",
+          "key": "over_stop_velocity_warn_thr",
+          "type": "double",
+          "access": "rw",
+          "value": 1.389
+        },
+        {
+          "mode": "update",
+          "key": "resample_time",
+          "type": "double",
+          "access": "rw",
+          "value": 2
+        },
+        {
+          "mode": "update",
+          "key": "backward_min_jerk",
+          "type": "double",
+          "access": "rw",
+          "value": -1.5
+        },
+        {
+          "mode": "update",
+          "key": "forward_min_jerk",
+          "type": "double",
+          "access": "rw",
+          "value": -0.3
+        },
+        {
+          "mode": "update",
+          "key": "engage_velocity",
+          "type": "double",
+          "access": "rw",
+          "value": 0.25
+        },
+        {
+          "mode": "update",
+          "key": "ego_nearest_yaw_threshold",
+          "type": "double",
+          "access": "rw",
+          "value": 1.046
+        },
+        {
+          "mode": "update",
+          "key": "post_max_trajectory_length",
+          "type": "double",
+          "access": "rw",
+          "value": 300
+        },
+        {
+          "mode": "update",
+          "key": "normal_min_jerk",
+          "type": "double",
+          "access": "rw",
+          "value": -0.5
+        },
+        {
+          "mode": "update",
+          "key": "engage_acceleration",
+          "type": "double",
+          "access": "rw",
+          "value": 0.1
+        },
+        {
+          "mode": "update",
+          "key": "margin_to_insert_external_velocity_limit",
+          "type": "double",
+          "access": "rw",
+          "value": 0.3
+        },
+        {
+          "mode": "update",
+          "key": "replan_vel_deviation",
+          "type": "double",
+          "access": "rw",
+          "value": 5.53
+        },
+        {
+          "mode": "update",
+          "key": "backward_min_jerk_mild_stop",
+          "type": "double",
+          "access": "rw",
+          "value": -0.3
+        },
+        {
+          "mode": "update",
+          "key": "limit_min_jerk",
+          "type": "double",
+          "access": "rw",
+          "value": -1.5
+        },
+        {
+          "mode": "update",
+          "key": "ego_nearest_dist_threshold",
+          "type": "double",
+          "access": "rw",
+          "value": 3
+        },
+        {
+          "mode": "update",
+          "key": "sparse_resample_dt",
+          "type": "double",
+          "access": "rw",
+          "value": 0.5
+        },
+        {
+          "mode": "update",
+          "key": "algorithm_type",
+          "type": "string",
+          "access": "rw",
+          "value": "JerkFiltered"
+        },
+        {
+          "mode": "update",
+          "key": "turning_curve",
+          "type": "double",
+          "access": "rw",
+          "value": 0.025
+        },
+        {
+          "mode": "update",
+          "key": "publish_debug_trajs",
+          "type": "bool",
+          "access": "rw",
+          "value": false
+        },
+        {
+          "mode": "update",
+          "key": "Linf_over_v_weight",
+          "type": "double",
+          "access": "rw",
+          "value": 100000
+        },
+        {
+          "mode": "update",
+          "key": "Linf_over_a_weight",
+          "type": "double",
+          "access": "rw",
+          "value": 5000
+        },
+        {
+          "mode": "update",
+          "key": "L2_pseudo_jerk_weight",
+          "type": "double",
+          "access": "rw",
+          "value": 100
+        },
+        {
+          "mode": "update",
+          "key": "L2_over_v_weight",
+          "type": "double",
+          "access": "rw",
+          "value": 100000
+        },
+        {
+          "mode": "update",
+          "key": "L2_over_a_weight",
+          "type": "double",
+          "access": "rw",
+          "value": 1000
+        }
+      ]
+    }
+  ]
+}

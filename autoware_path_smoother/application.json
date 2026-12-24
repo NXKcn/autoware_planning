@@ -1,0 +1,25 @@
+{
+    "name": "autoware_path_smoother",
+    "version": "1.0.0",
+    "description": "",
+    "dependency_paths": [],
+    "dependencies": [
+        "acos_rt",
+        "orocos-kdl",
+        "libboost-all-dev",
+        "vehicle_info_util",
+        "migration_utils",
+        "transform_frame_ac",
+        "autoware_motion_utils",
+        "autoware_interpolation",
+        "humble_autoware_utils",
+        "autoware_osqp_interface",
+        "autoware_utils_geometry",
+        "autoware_utils_math",
+        "autoware_utils_system",
+        "autoware_utils_visualization",
+        "autoware_utils_debug",
+        "libacos_csclient",
+        "diagnostic_updater"
+    ]
+}

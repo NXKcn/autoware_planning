@@ -1,0 +1,15 @@
+{
+    "name": "freespace_planning_algorithms",
+    "version": "1.0.0",
+    "description": "",
+    "dependency_paths": [],
+    "dependencies": [
+        "orocos-kdl",
+        "acos_rt",
+        "migration_utils",
+        "transform_frame_ac",
+        "tier4_autoware_utils",
+        "vehicle_info_util",
+        "libacos_csclient"
+    ]
+}

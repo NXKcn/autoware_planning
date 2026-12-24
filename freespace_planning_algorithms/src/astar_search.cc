@@ -1,0 +1,468 @@
+// Copyright 2015-2019 Autoware Foundation. All rights reserved.
+//
+// Licensed under the Apache License, Version 2.0 (the "License");
+// you may not use this file except in compliance with the License.
+// You may obtain a copy of the License at
+//
+//     http://www.apache.org/licenses/LICENSE-2.0
+//
+// Unless required by applicable law or agreed to in writing, software
+// distributed under the License is distributed on an "AS IS" BASIS,
+// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+// See the License for the specific language governing permissions and
+// limitations under the License.
+
+#include "freespace_planning_algorithms/astar_search.h"
+
+#include "tier4_autoware_utils/tier4_autoware_utils.h"
+#include "tier4_autoware_utils/math/unit_conversion.h"
+#include "tier4_autoware_utils/geometry/geometry.h"
+
+#include "time_utils/time_utils.h"
+#include "transform_frame_ac/tf2/utils.h"
+#include "transform_frame_ac/tf2/convert.h"
+#include "transform_frame_ac/tf2_geometry_msgs/tf2_geometry_msgs.h"
+
+#include "builtin_interfaces.h"
+
+#include <vector>
+
+using namespace migration_utils;
+using namespace transform_frame_ac;
+
+namespace freespace_planning_algorithms
+{
+using AC_ROS::builtin_interfaces::msg::Time;
+
+double calcReedsSheppDistance(
+  const AC_ROS::geometry_msgs::msg::Pose & p1, const AC_ROS::geometry_msgs::msg::Pose & p2, double radius)
+{
+  const auto rs_space = ReedsSheppStateSpace(radius);
+  const ReedsSheppStateSpace::StateXYT pose0{
+    p1.position.x, p1.position.y, tf2::getYaw(p1.orientation)};
+  const ReedsSheppStateSpace::StateXYT pose1{
+    p2.position.x, p2.position.y, tf2::getYaw(p2.orientation)};
+  return rs_space.distance(pose0, pose1);
+}
+
+void setYaw(AC_ROS::geometry_msgs::msg::Quaternion * orientation, const double yaw)
+{
+  *orientation = tier4_autoware_utils::createQuaternionFromYaw(yaw);
+}
+
+AC_ROS::geometry_msgs::msg::Pose calcRelativePose(
+  const AC_ROS::geometry_msgs::msg::Pose & base_pose, const AC_ROS::geometry_msgs::msg::Pose & pose)
+{
+  tf2::Transform tf_transform;
+  tf2::convert(base_pose, tf_transform);
+
+  AC_ROS::geometry_msgs::msg::TransformStamped transform;
+  transform.transform = tf2::toMsg(tf_transform.inverse());
+
+  AC_ROS::geometry_msgs::msg::PoseStamped transformed;
+  AC_ROS::geometry_msgs::msg::PoseStamped pose_orig;
+  pose_orig.pose = pose;
+  tf2::doTransform(pose_orig, transformed, transform);
+
+  return transformed.pose;
+}
+
+AC_ROS::geometry_msgs::msg::Pose node2pose(const AstarNode & node)
+{
+  AC_ROS::geometry_msgs::msg::Pose pose_local;
+
+  pose_local.position.x = node.x;
+  pose_local.position.y = node.y;
+  pose_local.position.z = 0;
+  pose_local.orientation = tier4_autoware_utils::createQuaternionFromYaw(node.theta);
+
+  return pose_local;
+}
+
+AstarSearch::TransitionTable createTransitionTable(
+  const double minimum_turning_radius, const double maximum_turning_radius,
+  const int turning_radius_size, const double theta_size, const bool use_back)
+{
+  // Vehicle moving for each angle
+  AstarSearch::TransitionTable transition_table;
+  transition_table.resize(theta_size);
+
+  const double dtheta = 2.0 * M_PI / theta_size;
+
+  // Minimum moving distance with one state update
+  // arc  = r * theta
+  const auto & R_min = minimum_turning_radius;
+  const auto & R_max = maximum_turning_radius;
+  const double step_min = R_min * dtheta;
+  const double dR = (R_max - R_min) / std::max(turning_radius_size -1,1);
+  
+  // NodeUpdate actions
+  std::vector<NodeUpdate> forward_node_candidates;
+  const NodeUpdate forward_straight{step_min, 0.0, 0.0, step_min, false, false};
+  forward_node_candidates.push_back(forward_straight);
+  for (int i = 0; i < turning_radius_size; ++i) {
+    double R = R_min + i * dR;
+    double step = R * dtheta;
+    const NodeUpdate forward_left{
+      R * sin(dtheta), R * (1 - cos(dtheta)), dtheta, step, true, false};
+    const NodeUpdate forward_right = forward_left.flipped();
+    forward_node_candidates.push_back(forward_left);
+    forward_node_candidates.push_back(forward_right);
+  }
+
+  for (int i = 0; i < theta_size; i++) {
+    const double theta = dtheta * i;
+
+    for (const auto & nu : forward_node_candidates) {
+      transition_table[i].push_back(nu.rotated(theta));
+    }
+
+    if (use_back) {
+      for (const auto & nu : forward_node_candidates) {
+        transition_table[i].push_back(nu.reversed().rotated(theta));
+      }
+    }
+  }
+
+  return transition_table;
+}
+
+AstarSearch::AstarSearch(
+  const PlannerCommonParam & planner_common_param, const VehicleShape & collision_vehicle_shape,
+  const AstarParam & astar_param)
+: AbstractPlanningAlgorithm(planner_common_param, collision_vehicle_shape),
+  astar_param_(astar_param),
+  goal_node_(nullptr),
+  use_reeds_shepp_(true),
+  cspace_(rrtstar_core::CSpace(
+    rrtstar_core::Pose{0,0,0},
+    rrtstar_core::Pose{70,70,M_PI},
+    9.0,
+    [this](const rrtstar_core::Pose & pose) {
+      const int index_x = pose.x / 0.2;
+      const int index_y = pose.y / 0.2;
+      const int index_theta = discretizeAngle(pose.yaw, planner_common_param_.theta_size);
+      return !detectCollision(IndexXYT{index_x, index_y, index_theta});
+    }
+  ))
+{
+  transition_table_ = createTransitionTable(
+    planner_common_param_.minimum_turning_radius, planner_common_param_.maximum_turning_radius,
+    planner_common_param_.turning_radius_size, planner_common_param_.theta_size,
+    false);
+  transition_table_with_back_ = createTransitionTable(
+    planner_common_param_.minimum_turning_radius, planner_common_param_.maximum_turning_radius,
+    planner_common_param_.turning_radius_size, planner_common_param_.theta_size,
+    true);
+
+  y_scale_ = planner_common_param_.theta_size;
+}
+
+void AstarSearch::setMap(const AC_ROS::nav_msgs::msg::OccupancyGrid & costmap)
+{
+  AbstractPlanningAlgorithm::setMap(costmap);
+
+  clearNodes();
+
+  x_scale_ = costmap_.info.height;
+  graph_.reserve(100000);
+}
+
+MakePlaneStatus AstarSearch::makePlan(
+  const AC_ROS::geometry_msgs::msg::Pose & start_pose, const AC_ROS::geometry_msgs::msg::Pose & goal_pose,bool use_back)
+{
+  start_pose_ = global2local(costmap_, start_pose);
+  goal_pose_ = global2local(costmap_, goal_pose);
+
+  const MakePlaneStatus start_result = setStartNode();
+  if (start_result != MakePlaneStatus::SUCCESS) {
+    return start_result;
+  }
+
+  const MakePlaneStatus goal_result = setGoalNode();
+  if (goal_result != MakePlaneStatus::SUCCESS) {
+    return goal_result;
+  }
+
+  return search(use_back);
+}
+
+void AstarSearch::clearNodes()
+{
+  // clearing openlist is necessary because otherwise remaining elements of openlist
+  // point to deleted node.
+  nodes_.clear();
+  openlist_ = std::priority_queue<AstarNode *, std::vector<AstarNode *>, NodeComparison>();
+  graph_ = std::unordered_map<uint, AstarNode>();
+}
+
+MakePlaneStatus AstarSearch::setStartNode()
+{
+  const auto index = pose2index(costmap_, start_pose_, planner_common_param_.theta_size);
+
+  const MakePlaneStatus detect_start_status = detectStartCollision(index);
+  if (detect_start_status == MakePlaneStatus::FAILURE_ASTAR_START_HIT_MAP_NODE) {
+    return MakePlaneStatus::FAILURE_ASTAR_START_HIT_MAP_NODE;
+  }
+  else if (detect_start_status == MakePlaneStatus::FAILURE_ASTAR_START_HIT_COLL_NODE) {
+    return MakePlaneStatus::FAILURE_ASTAR_START_HIT_COLL_NODE;
+  }
+
+  // Set start node
+  AstarNode * start_node = getNodeRef(index);
+  start_node->x = start_pose_.position.x;
+  start_node->y = start_pose_.position.y;
+  start_node->theta = 2.0 * M_PI / planner_common_param_.theta_size * index.theta;
+  start_node->gc = 0;
+  start_node->hc = estimateCost(start_pose_);
+  start_node->is_back = false;
+  start_node->status = NodeStatus::Open;
+  start_node->parent = nullptr;
+
+  // Push start node to openlist
+  openlist_.push(start_node);
+
+  return MakePlaneStatus::SUCCESS;
+}
+
+MakePlaneStatus AstarSearch::setGoalNode()
+{
+  const auto index = pose2index(costmap_, goal_pose_, planner_common_param_.theta_size);
+
+  const MakePlaneStatus detect_goal_status = detectGoalCollision(index);
+  if (detect_goal_status == MakePlaneStatus::FAILURE_ASTAR_GOAL_HIT_MAP_NODE) {
+    return MakePlaneStatus::FAILURE_ASTAR_GOAL_HIT_MAP_NODE;
+  }
+  else if (detect_goal_status == MakePlaneStatus::FAILURE_ASTAR_GOAL_HIT_COLL_NODE) {
+    return MakePlaneStatus::FAILURE_ASTAR_GOAL_HIT_COLL_NODE;
+  }
+
+  return MakePlaneStatus::SUCCESS;
+}
+
+double AstarSearch::estimateCost(const AC_ROS::geometry_msgs::msg::Pose & pose) const
+{
+  double total_cost = 0.0;
+  // Temporarily, until reeds_shepp gets stable.
+  if (use_reeds_shepp_) {
+    const double radius = (planner_common_param_.minimum_turning_radius +
+                           planner_common_param_.maximum_turning_radius) *
+                          0.5;
+    total_cost +=
+      calcReedsSheppDistance(pose, goal_pose_, radius) * astar_param_.distance_heuristic_weight;
+  } else {
+    total_cost += tier4_autoware_utils::calcDistance2d(pose, goal_pose_) *
+                  astar_param_.distance_heuristic_weight;
+  }
+  return total_cost;
+}
+
+AC_ROS::geometry_msgs::msg::Pose AstarSearch::stateXYT2Pose(Pose p) const 
+{
+  AC_ROS::geometry_msgs::msg::Pose pose_local;
+  pose_local.position.x = p.x;
+  pose_local.position.y = p.y;
+  pose_local.position.z = goal_pose_.position.z;
+  pose_local.orientation = tier4_autoware_utils::createQuaternionFromYaw(p.yaw);
+  return pose_local;
+} 
+
+void AstarSearch::getRsPath(std::vector<Pose> poses)
+{
+  AC_ROS::std_msgs::msg::Header header;
+  header.stamp = migration_utils::getTimeStampNow();
+  header.frame_id = costmap_.header.frame_id;
+
+  waypoints_.waypoints.pop_back();
+
+  for(const auto & p : poses){
+    AC_ROS::geometry_msgs::msg::PoseStamped pose;
+    pose.header = header;
+    pose.pose = local2global(costmap_, stateXYT2Pose(p));
+
+    PlannerWaypoint pw;
+    pw.pose = pose;
+    pw.is_back = false; // to be updated
+    waypoints_.waypoints.push_back(pw);
+  }
+}
+bool rsEnbl = 0; // test
+MakePlaneStatus AstarSearch::search(bool use_back)
+{
+  const Time begin = migration_utils::getTimeStampNow();
+
+  // Start A* search
+  int i = 0,j = 0;
+  // int back_cnt = 0;
+  while(!openlist_.empty()){
+    // Check time and terminate if the search reaches the time limit
+    const Time now = migration_utils::getTimeStampNow();
+    const double msec = migration_utils::getSecFromDuration(migration_utils::getDuration(now,begin)) * 1000.0;
+    if (msec > planner_common_param_.time_limit) {
+      // if(mesc > 0.000001)
+      return MakePlaneStatus::FAILURE_TIME_LIMIT;
+    }
+
+    // Expand minimum cost node
+    AstarNode * current_node = openlist_.top();
+    openlist_.pop();
+    current_node->status = NodeStatus::Closed;
+
+    Pose curPose;
+    curPose.x = current_node->x;
+    curPose.y = current_node->y;
+    curPose.yaw = current_node->theta;
+    Pose goalPose;
+    goalPose.x = goal_pose_.position.x;
+    goalPose.y = goal_pose_.position.y;
+    goalPose.yaw = tf2::getYaw(goal_pose_.orientation);
+
+    std::vector<Pose> poses;
+    i++;
+    j++;
+    if((i > 1000) && (rsEnbl)){
+      i = 0;
+      std::cout << "call rs" << std::endl;
+      if(cspace_.getRSPath(curPose,goalPose,0.2,poses)){
+        goal_node_ = current_node;
+        setPath(*current_node);
+        getRsPath(poses);
+        std::cout << "rs success! poses size: " << poses.size() << " steps: " << j << std::endl;
+        return MakePlaneStatus::SUCCESS;
+      }
+    }
+
+    if (isGoal(*current_node)) {
+      goal_node_ = current_node;
+      setPath(*current_node);
+      std::cout << "A star success! poses size: " << poses.size() << " steps: " << j << std::endl;
+      return MakePlaneStatus::SUCCESS;
+    }
+
+    // Transit
+    const auto index_theta = discretizeAngle(current_node->theta, planner_common_param_.theta_size);
+    AstarSearch::TransitionTable transition_table_tmp;
+    if(use_back){
+      transition_table_tmp = transition_table_with_back_;
+    }
+    else{
+      transition_table_tmp = transition_table_;
+    }
+
+    for (const auto & transition : transition_table_tmp[index_theta]) {
+      const bool is_turning_point = transition.is_back != current_node->is_back;
+
+      const double move_cost = is_turning_point
+                                 // ? 3.0 * transition.distance
+                                 ? planner_common_param_.reverse_weight * transition.distance
+                                 : transition.distance;
+
+      // Calculate index of the next state
+      AC_ROS::geometry_msgs::msg::Pose next_pose;
+      next_pose.position.x = current_node->x + transition.shift_x;
+      next_pose.position.y = current_node->y + transition.shift_y;
+      setYaw(&next_pose.orientation, current_node->theta + transition.shift_theta);
+      const auto next_index = pose2index(costmap_, next_pose, planner_common_param_.theta_size);
+
+      if (detectCollision(next_index)) {
+        continue;
+      }
+
+      // Compare cost
+      AstarNode * next_node = getNodeRef(next_index);
+      if (next_node->status == NodeStatus::None) {
+        next_node->status = NodeStatus::Open;
+        next_node->x = next_pose.position.x;
+        next_node->y = next_pose.position.y;
+        next_node->theta = tf2::getYaw(next_pose.orientation);
+        next_node->gc = current_node->gc + move_cost;
+        next_node->hc = estimateCost(next_pose);
+        next_node->is_back = transition.is_back;
+        next_node->parent = current_node;
+        openlist_.push(next_node);
+        continue;
+      }
+    }
+  }
+
+  // Failed to find path
+  std::cout << "Failed to find path" << std::endl;
+  return MakePlaneStatus::FAILURE_ASTAR;
+}
+
+void AstarSearch::setPath(const AstarNode & goal_node)
+{
+  AC_ROS::std_msgs::msg::Header header;
+  header.stamp = migration_utils::getTimeStampNow();
+  header.frame_id = costmap_.header.frame_id;
+
+  waypoints_.header = header;
+  waypoints_.waypoints.clear();
+
+  // From the goal node to the start node
+  const AstarNode * node = &goal_node;
+
+  while (node != nullptr) {
+    AC_ROS::geometry_msgs::msg::PoseStamped pose;
+    pose.header = header;
+    pose.pose = local2global(costmap_, node2pose(*node));
+
+    // PlannerWaypoint
+    PlannerWaypoint pw;
+    pw.pose = pose;
+    pw.is_back = node->is_back;
+    waypoints_.waypoints.push_back(pw);
+
+    // To the next node
+    node = node->parent;
+  }
+
+  // Reverse the vector to be start to goal order
+  std::reverse(waypoints_.waypoints.begin(), waypoints_.waypoints.end());
+
+  // Update first point direction
+  if (waypoints_.waypoints.size() > 1) {
+    waypoints_.waypoints.at(0).is_back = waypoints_.waypoints.at(1).is_back;
+  }
+}
+
+bool AstarSearch::isGoal(const AstarNode & node) const
+{
+  const double lateral_goal_range = planner_common_param_.lateral_goal_range / 2.0;
+  const double longitudinal_goal_range = planner_common_param_.longitudinal_goal_range / 2.0;
+  const double goal_angle =
+    tier4_autoware_utils::deg2rad(planner_common_param_.angle_goal_range / 2.0);
+
+  const auto relative_pose = calcRelativePose(goal_pose_, node2pose(node));
+
+  // Check conditions
+  if (astar_param_.only_behind_solutions && relative_pose.position.x > 0) {
+    return false;
+  }
+
+  if (
+    std::fabs(relative_pose.position.x) > longitudinal_goal_range ||
+    std::fabs(relative_pose.position.y) > lateral_goal_range) {
+    return false;
+  }
+
+  const auto angle_diff =
+    tier4_autoware_utils::normalizeRadian(tf2::getYaw(relative_pose.orientation));
+  if (std::abs(angle_diff) > goal_angle) {
+    return false;
+  }
+
+  return true;
+}
+
+AC_ROS::geometry_msgs::msg::Pose AstarSearch::node2pose(const AstarNode & node) const
+{
+  AC_ROS::geometry_msgs::msg::Pose pose_local;
+  pose_local.position.x = node.x;
+  pose_local.position.y = node.y;
+  pose_local.position.z = goal_pose_.position.z;
+  pose_local.orientation = tier4_autoware_utils::createQuaternionFromYaw(node.theta);
+  return pose_local;
+}
+
+}  // namespace freespace_planning_algorithms

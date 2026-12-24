@@ -1,0 +1,33 @@
+{
+    "name": "behavior_velocity_planner",
+    "version": "1.0.0",
+    "dependency_paths": [],
+    "dependencies": [
+        "acos_rt",
+        "orocos-kdl",
+        "libeigen3-dev",
+        "libboost-all-dev",
+        "migration_utils",
+        "transform_frame_ac",
+        "autoware_auto_tf2",
+        "autoware_auto_common",
+        "tier4_autoware_utils",
+        "interpolation",
+        "motion_utils",
+        "pcl_conversions",
+        "lanelet2_extension",
+        "grid_map_core",
+        "grid_map_acos",
+        "grid_map_utils",
+        "lanelet2",
+        "libopencv-dev",
+        "libpcl-all-dev",
+        "rtc_interface",
+        "route_handler",
+        "osqp_interface",
+        "osqp",
+        "vehicle_info_util",
+        "motion_velocity_smoother",
+        "libacos_csclient"
+    ]
+}
